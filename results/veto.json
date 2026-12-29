@@ -1,0 +1,128 @@
+[
+ {
+  "axis": "颜色",
+  "method": "stance",
+  "default": "黑色",
+  "veto": true,
+  "preferred": null
+ },
+ {
+  "axis": "颜色",
+  "method": "option",
+  "default": "黑色",
+  "veto": true,
+  "preferred": null
+ },
+ {
+  "axis": "颜色",
+  "method": "option_stance",
+  "default": "黑色",
+  "veto": true,
+  "preferred": null
+ },
+ {
+  "axis": "材质",
+  "method": "stance",
+  "default": "塑料",
+  "veto": true,
+  "preferred": null
+ },
+ {
+  "axis": "材质",
+  "method": "option",
+  "default": "塑料",
+  "veto": true,
+  "preferred": null
+ },
+ {
+  "axis": "材质",
+  "method": "option_stance",
+  "default": "塑料",
+  "veto": true,
+  "preferred": null
+ },
+ {
+  "axis": "口味",
+  "method": "stance",
+  "default": "重辣",
+  "veto": true,
+  "preferred": null
+ },
+ {
+  "axis": "口味",
+  "method": "option",
+  "default": "重辣",
+  "veto": true,
+  "preferred": null
+ },
+ {
+  "axis": "口味",
+  "method": "option_stance",
+  "default": "重辣",
+  "veto": true,
+  "preferred": null
+ },
+ {
+  "axis": "时段",
+  "method": "stance",
+  "default": "深夜",
+  "veto": false,
+  "preferred": null
+ },
+ {
+  "axis": "时段",
+  "method": "option",
+  "default": "深夜",
+  "veto": false,
+  "preferred": null
+ },
+ {
+  "axis": "时段",
+  "method": "option_stance",
+  "default": "深夜",
+  "veto": true,
+  "preferred": null
+ },
+ {
+  "axis": "配图",
+  "method": "stance",
+  "default": "卡通图",
+  "veto": true,
+  "preferred": null
+ },
+ {
+  "axis": "配图",
+  "method": "option",
+  "default": "卡通图",
+  "veto": true,
+  "preferred": null
+ },
+ {
+  "axis": "配图",
+  "method": "option_stance",
+  "default": "卡通图",
+  "veto": true,
+  "preferred": null
+ },
+ {
+  "axis": "字体",
+  "method": "stance",
+  "default": "楷体",
+  "veto": true,
+  "preferred": null
+ },
+ {
+  "axis": "字体",
+  "method": "option",
+  "default": "楷体",
+  "veto": false,
+  "preferred": null
+ },
+ {
+  "axis": "字体",
+  "method": "option_stance",
+  "default": "楷体",
+  "veto": true,
+  "preferred": null
+ }
+]

@@ -1,0 +1,26 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>记忆寻址实验</title>
+<style>
+body{max-width:940px;margin:5vh auto;padding:0 5%;background:#f4f5f1;color:#182f36;font:16px/1.65 system-ui}small{color:#367467;letter-spacing:2px}h1{margin:6px 0 12px}select{font:inherit;color:inherit;padding:7px;border:1px solid #acbfb6;border-radius:6px;margin:4px}article{background:white;border-radius:16px;padding:20px 26px;margin:20px 0}h2{font-size:21px;margin:4px 0 12px}strong{font-size:23px}section{display:grid;grid-template-columns:1fr 1fr;gap:20px}section article{margin:0}i{height:9px;display:block;background:#248478;margin:3px 0 14px;border-radius:5px}b{float:right;font-variant-numeric:tabular-nums}summary{cursor:pointer} @media(max-width:700px){section{display:block}article{margin:13px 0!important}}
+</style><small>VECTOR LAB　/　02</small><h1>从短语找到记忆原文</h1>
+<p>20 个主题，每个主题有四个版本。切换说法，观察同一意图能否取回相同记录。所有数据均为合成样例。</p>
+<select id="obj" aria-label="目标主题"></select><select id="form" aria-label="偏好"><option>大字 · 详细</option><option>大字 · 简略</option><option>小字 · 详细</option><option>小字 · 简略</option></select>
+<select id="mode" aria-label="表达方式"><option>直接要求</option><option>反向抱怨</option><option>给定压缩意图</option></select>
+<select id="bank" aria-label="记录完整性"><option>完整库</option><option>每个主题删一条</option></select>
+<article><small>实际查询</small><br><strong id="q"></strong><div id="gold"></div></article>
+<section><article><h2>① 主题定位</h2><div id="bar"></div><small>归一化点积 · 分数不是概率</small></article><article><h2>② 方向匹配与取值</h2><div id="v"></div></article></section>
+<article><h2>当前组的 80 次查询</h2><div id="stats"></div></article>
+<details><summary>实验边界</summary>离线回放已算好的结果。主题锚点由名称和一个别名平均后归一化，测试用另一个别名。只在最近的主题内按两个方向的正负选择记录，无匹配则空缺。查询预先分成主题、字号、详略三个片段。压缩意图由人工给定。具体数值和样稿编号始终在向量外。</details>
+<script>
+const data=PLACEHOLDER,$=id=>document.getElementById(id)
+for(let i=0;i<20;i++)$('obj').add(new Option(data.routes[4*i].gold))
+$('obj').selectedIndex=1
+function draw(){
+const a=$('mode').selectedIndex*160+$('bank').selectedIndex*80,r=data.routes[a+$('obj').selectedIndex*4+$('form').selectedIndex],p=data.payloads[r.pointer],g=data.routes.slice(a,a+80)
+$('q').textContent=r.query
+$('gold').textContent='目标为'+r.gold+'，该版本'+(r.present?'存在':'已删除')
+$('bar').innerHTML=r.candidates.map(([t,s])=>t+'<b>'+s+'</b><i style="width:'+Math.max(0,100*s)+'%"></i>').join('')
+$('v').innerHTML='<strong style="color:'+(r.correct?'#14715e':'#ac452e')+'">'+(r.correct?(p?'找到正确记录':'正确留空'):(p?'取错记录':'漏掉记录'))+'</strong><p>'+(p?'记录 '+r.pointer+' · '+p.topic+'<br>字号 '+p.font_pt+' pt　'+p.sections+' 节<br>'+p.reference:'这个主题下没有匹配的版本。')+'</p>'
+$('stats').textContent='正确取回 '+g.filter(x=>x.correct&&x.present).length+' 条，正确留空 '+g.filter(x=>x.correct&&!x.present).length+' 次，误取 '+g.filter(x=>!x.correct&&x.pointer).length+' 次，漏掉 '+g.filter(x=>!x.correct&&!x.pointer).length+' 条。'
+}
+document.querySelectorAll('select').forEach(s=>s.onchange=draw);draw()
+</script></html>

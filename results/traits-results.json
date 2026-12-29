@@ -1,0 +1,9035 @@
+{
+ "memory": [
+  [
+   0,
+   "+",
+   "周报开头直接说结果"
+  ],
+  [
+   10,
+   "+",
+   "拿不准请清楚标明推测"
+  ],
+  [
+   9,
+   "+",
+   "我习惯先自己排查错误"
+  ],
+  [
+   -1,
+   "N",
+   "硬盘容量还够"
+  ],
+  [
+   3,
+   "T",
+   "队友喜欢直接覆盖旧版"
+  ],
+  [
+   4,
+   "T",
+   "组员希望逐步指导"
+  ],
+  [
+   0,
+   "-",
+   "不爱听长篇铺垫"
+  ],
+  [
+   -1,
+   "N",
+   "项目周五开会"
+  ],
+  [
+   6,
+   "+",
+   "我习惯提前列好步骤"
+  ],
+  [
+   -1,
+   "N",
+   "小组名单已经更新"
+  ],
+  [
+   1,
+   "T",
+   "导师习惯先表扬再批评"
+  ],
+  [
+   15,
+   "+",
+   "我愿意为长寿命多付一点"
+  ],
+  [
+   -1,
+   "N",
+   "新来的同事叫小陈"
+  ],
+  [
+   13,
+   "+",
+   "一屏只放核心数字"
+  ],
+  [
+   9,
+   "T",
+   "同桌遇事立刻问老师"
+  ],
+  [
+   4,
+   "-",
+   "不想每一步都被指挥"
+  ],
+  [
+   11,
+   "T",
+   "社长喜欢公开辩论"
+  ],
+  [
+   4,
+   "-",
+   "别盯着我的每个操作"
+  ],
+  [
+   0,
+   "+",
+   "给我先讲结论再讲原因"
+  ],
+  [
+   11,
+   "-",
+   "当众争论让我很不舒服"
+  ],
+  [
+   15,
+   "-",
+   "我不爱追赶新品"
+  ],
+  [
+   -1,
+   "N",
+   "设计图发到群里了"
+  ],
+  [
+   5,
+   "+",
+   "周末我爱跟两三人小聚"
+  ],
+  [
+   15,
+   "+",
+   "买东西我更看重耐用"
+  ],
+  [
+   12,
+   "E",
+   "这次演出必须穿黑衣"
+  ],
+  [
+   8,
+   "+",
+   "我在安静的地方效率高"
+  ],
+  [
+   7,
+   "T",
+   "老师爱先讲抽象原理"
+  ],
+  [
+   -1,
+   "N",
+   "礼堂可以坐两百人"
+  ],
+  [
+   4,
+   "E",
+   "这次进实验室要跟教员做"
+  ],
+  [
+   6,
+   "T",
+   "朋友常常说走就走"
+  ],
+  [
+   -1,
+   "N",
+   "午餐有三道菜"
+  ],
+  [
+   12,
+   "+",
+   "我喜欢白色桌面"
+  ],
+  [
+   0,
+   "T",
+   "同学喜欢从背景开始讲"
+  ],
+  [
+   -1,
+   "N",
+   "报告日期写错了"
+  ],
+  [
+   7,
+   "-",
+   "不喜欢上来就背定义"
+  ],
+  [
+   -1,
+   "N",
+   "参访车辆停在校门口"
+  ],
+  [
+   9,
+   "-",
+   "别一开始就把答案告诉我"
+  ],
+  [
+   15,
+   "-",
+   "频繁换代让我反感"
+  ],
+  [
+   3,
+   "E",
+   "临时草稿这次可以覆盖"
+  ],
+  [
+   -1,
+   "N",
+   "合作协议明天签字"
+  ],
+  [
+   0,
+   "-",
+   "别把重点留在最后"
+  ],
+  [
+   6,
+   "-",
+   "不爱走到哪算哪"
+  ],
+  [
+   5,
+   "T",
+   "室友最喜欢热闹大派对"
+  ],
+  [
+   10,
+   "T",
+   "演讲者说话非常肯定"
+  ],
+  [
+   13,
+   "T",
+   "客户喜欢密密麻麻的表"
+  ],
+  [
+   -1,
+   "N",
+   "网页今天无法打开"
+  ],
+  [
+   -1,
+   "N",
+   "耳机充电线断了"
+  ],
+  [
+   14,
+   "T",
+   "同学用在线编辑器"
+  ],
+  [
+   3,
+   "+",
+   "我会留一条能撤回的路"
+  ],
+  [
+   15,
+   "T",
+   "朋友每年都换新机"
+  ],
+  [
+   12,
+   "-",
+   "纯黑外壳我不会买"
+  ],
+  [
+   11,
+   "E",
+   "这次公开听证必须现场说"
+  ],
+  [
+   -1,
+   "N",
+   "这家店有新产品"
+  ],
+  [
+   8,
+   "E",
+   "今天排练需要开音响"
+  ],
+  [
+   5,
+   "-",
+   "太多人一起玩我会累"
+  ],
+  [
+   -1,
+   "N",
+   "昨晚下雨了"
+  ],
+  [
+   -1,
+   "N",
+   "手机刚升级"
+  ],
+  [
+   11,
+   "+",
+   "意见不合我喜欢私下谈"
+  ],
+  [
+   6,
+   "-",
+   "讨厌临时改行程"
+  ],
+  [
+   5,
+   "-",
+   "我不喜欢大型聚会"
+  ],
+  [
+   9,
+   "+",
+   "遇到难题先让我试一下"
+  ],
+  [
+   1,
+   "-",
+   "别兜圈子暗示错误"
+  ],
+  [
+   15,
+   "E",
+   "这次展示需要最新样机"
+  ],
+  [
+   14,
+   "+",
+   "我偏向能离线运行的软件"
+  ],
+  [
+   8,
+   "T",
+   "同事习惯开音乐写代码"
+  ],
+  [
+   2,
+   "+",
+   "选方案我先看实测数据"
+  ],
+  [
+   1,
+   "+",
+   "有不同意见就直说"
+  ],
+  [
+   11,
+   "-",
+   "别在群里公开对质"
+  ],
+  [
+   12,
+   "T",
+   "家人偏爱黑色手机"
+  ],
+  [
+   -1,
+   "N",
+   "旅行箱放在门口"
+  ],
+  [
+   10,
+   "+",
+   "我欣赏坦白说不知道"
+  ],
+  [
+   12,
+   "-",
+   "我讨厌黑色键盘"
+  ],
+  [
+   -1,
+   "N",
+   "课堂教室临时更换"
+  ],
+  [
+   9,
+   "E",
+   "今天赶车直接告诉我答案"
+  ],
+  [
+   14,
+   "+",
+   "数据处理我喜欢本地完成"
+  ],
+  [
+   8,
+   "-",
+   "有人说话我很难集中"
+  ],
+  [
+   10,
+   "-",
+   "不确定别装作很肯定"
+  ],
+  [
+   -1,
+   "N",
+   "算法程序运行成功"
+  ],
+  [
+   -1,
+   "N",
+   "论文有四个章节"
+  ],
+  [
+   6,
+   "+",
+   "出门前我会排好路线"
+  ],
+  [
+   14,
+   "-",
+   "别让我上传文件到云端"
+  ],
+  [
+   10,
+   "-",
+   "我反感把猜测当事实"
+  ],
+  [
+   -1,
+   "N",
+   "下课后去图书馆"
+  ],
+  [
+   14,
+   "E",
+   "这次合作需要共享云文档"
+  ],
+  [
+   3,
+   "+",
+   "尝试新系统我先做备份"
+  ],
+  [
+   8,
+   "-",
+   "不喜欢边工作边放歌"
+  ],
+  [
+   13,
+   "E",
+   "这次速查卡需要紧凑排版"
+  ],
+  [
+   2,
+   "T",
+   "同事凭感觉挑方案"
+  ],
+  [
+   7,
+   "+",
+   "学概念我先看具体例子"
+  ],
+  [
+   1,
+   "-",
+   "不用先夸我一遍"
+  ],
+  [
+   5,
+   "+",
+   "人少的饭局更自在"
+  ],
+  [
+   3,
+   "-",
+   "没法恢复的改动我很谨慎"
+  ],
+  [
+   -1,
+   "N",
+   "生日蛋糕还没取"
+  ],
+  [
+   -1,
+   "N",
+   "照片保存在相册里"
+  ],
+  [
+   13,
+   "+",
+   "界面我偏好留白"
+  ],
+  [
+   5,
+   "E",
+   "这次校庆我要去集体合影"
+  ],
+  [
+   -1,
+   "N",
+   "手表电池没电了"
+  ],
+  [
+   2,
+   "E",
+   "这次点菜凭感觉就行"
+  ],
+  [
+   -1,
+   "N",
+   "开场时间改到三点"
+  ],
+  [
+   1,
+   "+",
+   "批改时直接指出问题"
+  ],
+  [
+   -1,
+   "N",
+   "演示文稿已经提交"
+  ],
+  [
+   14,
+   "-",
+   "不想依赖联网才能用"
+  ],
+  [
+   2,
+   "+",
+   "我会用小样本验证猜想"
+  ],
+  [
+   4,
+   "+",
+   "目标说清后让我独立做"
+  ],
+  [
+   7,
+   "E",
+   "这次考前先背公式"
+  ],
+  [
+   7,
+   "+",
+   "先让我跑一个小实验"
+  ],
+  [
+   1,
+   "E",
+   "新人第一次试讲先鼓励"
+  ],
+  [
+   0,
+   "E",
+   "这次致辞要先铺垫"
+  ],
+  [
+   -1,
+   "N",
+   "昨天的故障已处理"
+  ],
+  [
+   10,
+   "E",
+   "这次游戏规则要求盲猜"
+  ],
+  [
+   2,
+   "-",
+   "光有宣传口号说服不了我"
+  ],
+  [
+   -1,
+   "N",
+   "谜题有三个关卡"
+  ],
+  [
+   -1,
+   "N",
+   "设备说明书在桌上"
+  ],
+  [
+   4,
+   "+",
+   "我喜欢自己决定实现方法"
+  ],
+  [
+   11,
+   "+",
+   "有分歧单独找我聊"
+  ],
+  [
+   3,
+   "-",
+   "别直接覆盖唯一副本"
+  ],
+  [
+   9,
+   "-",
+   "不喜欢别人马上接管"
+  ],
+  [
+   -1,
+   "N",
+   "地图比例尺太小"
+  ],
+  [
+   7,
+   "-",
+   "纯理论开场让我走神"
+  ],
+  [
+   8,
+   "+",
+   "写东西我会关掉背景音乐"
+  ],
+  [
+   13,
+   "-",
+   "我不喜欢排版太挤"
+  ],
+  [
+   13,
+   "-",
+   "别把所有内容塞进一页"
+  ],
+  [
+   -1,
+   "N",
+   "这次投票只有五人"
+  ],
+  [
+   -1,
+   "N",
+   "历史档案编号有误"
+  ],
+  [
+   -1,
+   "N",
+   "翻译器支持英文"
+  ],
+  [
+   6,
+   "E",
+   "这次散步不定路线"
+  ],
+  [
+   2,
+   "-",
+   "不信只靠直觉的判断"
+  ],
+  [
+   12,
+   "+",
+   "机箱选了白色"
+  ]
+ ],
+ "summary": {
+  "explicit/plain/all": {
+   "three": {
+    "first": 14,
+    "pos": 13,
+    "neg": 5,
+    "both": 3,
+    "noise": 6,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 14,
+    "pos": 15,
+    "neg": 9,
+    "both": 8,
+    "noise": 11,
+    "wrong_first": 0
+   }
+  },
+  "explicit/plain/behavior": {
+   "three": {
+    "first": 11,
+    "pos": 9,
+    "neg": 4,
+    "both": 2,
+    "noise": 4,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 11,
+    "pos": 11,
+    "neg": 6,
+    "both": 5,
+    "noise": 7,
+    "wrong_first": 0
+   }
+  },
+  "explicit/plain/other": {
+   "three": {
+    "first": 3,
+    "pos": 4,
+    "neg": 1,
+    "both": 1,
+    "noise": 2,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 3,
+    "pos": 4,
+    "neg": 3,
+    "both": 3,
+    "noise": 4,
+    "wrong_first": 0
+   }
+  },
+  "explicit/stance/all": {
+   "three": {
+    "first": 12,
+    "pos": 11,
+    "neg": 8,
+    "both": 5,
+    "noise": 1,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 12,
+    "pos": 13,
+    "neg": 9,
+    "both": 6,
+    "noise": 5,
+    "wrong_first": 0
+   }
+  },
+  "explicit/stance/behavior": {
+   "three": {
+    "first": 9,
+    "pos": 7,
+    "neg": 5,
+    "both": 2,
+    "noise": 1,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 9,
+    "pos": 9,
+    "neg": 6,
+    "both": 3,
+    "noise": 3,
+    "wrong_first": 0
+   }
+  },
+  "explicit/stance/other": {
+   "three": {
+    "first": 3,
+    "pos": 4,
+    "neg": 3,
+    "both": 3,
+    "noise": 0,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 3,
+    "pos": 4,
+    "neg": 3,
+    "both": 3,
+    "noise": 2,
+    "wrong_first": 0
+   }
+  },
+  "explicit/combined/all": {
+   "three": {
+    "first": 13,
+    "pos": 12,
+    "neg": 10,
+    "both": 7,
+    "noise": 1,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 13,
+    "pos": 13,
+    "neg": 12,
+    "both": 9,
+    "noise": 5,
+    "wrong_first": 0
+   }
+  },
+  "explicit/combined/behavior": {
+   "three": {
+    "first": 9,
+    "pos": 9,
+    "neg": 6,
+    "both": 4,
+    "noise": 1,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 9,
+    "pos": 10,
+    "neg": 8,
+    "both": 6,
+    "noise": 4,
+    "wrong_first": 0
+   }
+  },
+  "explicit/combined/other": {
+   "three": {
+    "first": 4,
+    "pos": 3,
+    "neg": 4,
+    "both": 3,
+    "noise": 0,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 4,
+    "pos": 3,
+    "neg": 4,
+    "both": 3,
+    "noise": 1,
+    "wrong_first": 0
+   }
+  },
+  "explicit/extra/all": {
+   "three": {
+    "first": 8,
+    "pos": 11,
+    "neg": 6,
+    "both": 4,
+    "noise": 1,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 8,
+    "pos": 13,
+    "neg": 10,
+    "both": 7,
+    "noise": 1,
+    "wrong_first": 0
+   }
+  },
+  "explicit/extra/behavior": {
+   "three": {
+    "first": 4,
+    "pos": 8,
+    "neg": 4,
+    "both": 3,
+    "noise": 1,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 4,
+    "pos": 10,
+    "neg": 6,
+    "both": 4,
+    "noise": 1,
+    "wrong_first": 0
+   }
+  },
+  "explicit/extra/other": {
+   "three": {
+    "first": 4,
+    "pos": 3,
+    "neg": 2,
+    "both": 1,
+    "noise": 0,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 4,
+    "pos": 3,
+    "neg": 4,
+    "both": 3,
+    "noise": 0,
+    "wrong_first": 0
+   }
+  },
+  "transfer/plain/all": {
+   "three": {
+    "first": 3,
+    "pos": 7,
+    "neg": 3,
+    "both": 0,
+    "noise": 4,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 3,
+    "pos": 8,
+    "neg": 4,
+    "both": 2,
+    "noise": 12,
+    "wrong_first": 0
+   }
+  },
+  "transfer/plain/behavior": {
+   "three": {
+    "first": 1,
+    "pos": 6,
+    "neg": 2,
+    "both": 0,
+    "noise": 4,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 1,
+    "pos": 7,
+    "neg": 3,
+    "both": 2,
+    "noise": 9,
+    "wrong_first": 0
+   }
+  },
+  "transfer/plain/other": {
+   "three": {
+    "first": 2,
+    "pos": 1,
+    "neg": 1,
+    "both": 0,
+    "noise": 0,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 2,
+    "pos": 1,
+    "neg": 1,
+    "both": 0,
+    "noise": 3,
+    "wrong_first": 0
+   }
+  },
+  "transfer/stance/all": {
+   "three": {
+    "first": 6,
+    "pos": 6,
+    "neg": 5,
+    "both": 0,
+    "noise": 3,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 6,
+    "pos": 10,
+    "neg": 6,
+    "both": 3,
+    "noise": 8,
+    "wrong_first": 0
+   }
+  },
+  "transfer/stance/behavior": {
+   "three": {
+    "first": 5,
+    "pos": 6,
+    "neg": 3,
+    "both": 0,
+    "noise": 1,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 5,
+    "pos": 8,
+    "neg": 4,
+    "both": 2,
+    "noise": 6,
+    "wrong_first": 0
+   }
+  },
+  "transfer/stance/other": {
+   "three": {
+    "first": 1,
+    "pos": 0,
+    "neg": 2,
+    "both": 0,
+    "noise": 2,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 1,
+    "pos": 2,
+    "neg": 2,
+    "both": 1,
+    "noise": 2,
+    "wrong_first": 0
+   }
+  },
+  "transfer/options/all": {
+   "three": {
+    "first": 8,
+    "pos": 12,
+    "neg": 8,
+    "both": 5,
+    "noise": 1,
+    "wrong_first": 1
+   },
+   "six": {
+    "first": 8,
+    "pos": 13,
+    "neg": 11,
+    "both": 8,
+    "noise": 5,
+    "wrong_first": 1
+   }
+  },
+  "transfer/options/behavior": {
+   "three": {
+    "first": 5,
+    "pos": 9,
+    "neg": 5,
+    "both": 3,
+    "noise": 1,
+    "wrong_first": 1
+   },
+   "six": {
+    "first": 5,
+    "pos": 10,
+    "neg": 8,
+    "both": 6,
+    "noise": 4,
+    "wrong_first": 1
+   }
+  },
+  "transfer/options/other": {
+   "three": {
+    "first": 3,
+    "pos": 3,
+    "neg": 3,
+    "both": 2,
+    "noise": 0,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 3,
+    "pos": 3,
+    "neg": 3,
+    "both": 2,
+    "noise": 1,
+    "wrong_first": 0
+   }
+  },
+  "transfer/combined/all": {
+   "three": {
+    "first": 13,
+    "pos": 12,
+    "neg": 9,
+    "both": 6,
+    "noise": 1,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 13,
+    "pos": 14,
+    "neg": 10,
+    "both": 9,
+    "noise": 6,
+    "wrong_first": 0
+   }
+  },
+  "transfer/combined/behavior": {
+   "three": {
+    "first": 9,
+    "pos": 9,
+    "neg": 6,
+    "both": 4,
+    "noise": 1,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 9,
+    "pos": 11,
+    "neg": 7,
+    "both": 7,
+    "noise": 4,
+    "wrong_first": 0
+   }
+  },
+  "transfer/combined/other": {
+   "three": {
+    "first": 4,
+    "pos": 3,
+    "neg": 3,
+    "both": 2,
+    "noise": 0,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 4,
+    "pos": 3,
+    "neg": 3,
+    "both": 2,
+    "noise": 2,
+    "wrong_first": 0
+   }
+  },
+  "transfer/extra/all": {
+   "three": {
+    "first": 9,
+    "pos": 10,
+    "neg": 6,
+    "both": 4,
+    "noise": 1,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 9,
+    "pos": 12,
+    "neg": 9,
+    "both": 6,
+    "noise": 2,
+    "wrong_first": 0
+   }
+  },
+  "transfer/extra/behavior": {
+   "three": {
+    "first": 5,
+    "pos": 7,
+    "neg": 3,
+    "both": 2,
+    "noise": 1,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 5,
+    "pos": 9,
+    "neg": 6,
+    "both": 4,
+    "noise": 2,
+    "wrong_first": 0
+   }
+  },
+  "transfer/extra/other": {
+   "three": {
+    "first": 4,
+    "pos": 3,
+    "neg": 3,
+    "both": 2,
+    "noise": 0,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 4,
+    "pos": 3,
+    "neg": 3,
+    "both": 2,
+    "noise": 0,
+    "wrong_first": 0
+   }
+  },
+  "new/plain/all": {
+   "three": {
+    "first": 3,
+    "pos": 7,
+    "neg": 1,
+    "both": 0,
+    "noise": 4,
+    "wrong_first": 3
+   },
+   "six": {
+    "first": 3,
+    "pos": 11,
+    "neg": 4,
+    "both": 2,
+    "noise": 5,
+    "wrong_first": 3
+   }
+  },
+  "new/plain/behavior": {
+   "three": {
+    "first": 3,
+    "pos": 5,
+    "neg": 1,
+    "both": 0,
+    "noise": 3,
+    "wrong_first": 2
+   },
+   "six": {
+    "first": 3,
+    "pos": 9,
+    "neg": 3,
+    "both": 2,
+    "noise": 4,
+    "wrong_first": 2
+   }
+  },
+  "new/plain/other": {
+   "three": {
+    "first": 0,
+    "pos": 2,
+    "neg": 0,
+    "both": 0,
+    "noise": 1,
+    "wrong_first": 1
+   },
+   "six": {
+    "first": 0,
+    "pos": 2,
+    "neg": 1,
+    "both": 0,
+    "noise": 1,
+    "wrong_first": 1
+   }
+  },
+  "new/stance/all": {
+   "three": {
+    "first": 5,
+    "pos": 7,
+    "neg": 2,
+    "both": 0,
+    "noise": 4,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 5,
+    "pos": 12,
+    "neg": 6,
+    "both": 3,
+    "noise": 6,
+    "wrong_first": 0
+   }
+  },
+  "new/stance/behavior": {
+   "three": {
+    "first": 4,
+    "pos": 6,
+    "neg": 2,
+    "both": 0,
+    "noise": 4,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 4,
+    "pos": 9,
+    "neg": 5,
+    "both": 2,
+    "noise": 5,
+    "wrong_first": 0
+   }
+  },
+  "new/stance/other": {
+   "three": {
+    "first": 1,
+    "pos": 1,
+    "neg": 0,
+    "both": 0,
+    "noise": 0,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 1,
+    "pos": 3,
+    "neg": 1,
+    "both": 1,
+    "noise": 1,
+    "wrong_first": 0
+   }
+  },
+  "new/options/all": {
+   "three": {
+    "first": 9,
+    "pos": 7,
+    "neg": 9,
+    "both": 4,
+    "noise": 2,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 9,
+    "pos": 12,
+    "neg": 10,
+    "both": 8,
+    "noise": 4,
+    "wrong_first": 0
+   }
+  },
+  "new/options/behavior": {
+   "three": {
+    "first": 5,
+    "pos": 6,
+    "neg": 5,
+    "both": 3,
+    "noise": 1,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 5,
+    "pos": 8,
+    "neg": 6,
+    "both": 4,
+    "noise": 2,
+    "wrong_first": 0
+   }
+  },
+  "new/options/other": {
+   "three": {
+    "first": 4,
+    "pos": 1,
+    "neg": 4,
+    "both": 1,
+    "noise": 1,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 4,
+    "pos": 4,
+    "neg": 4,
+    "both": 4,
+    "noise": 2,
+    "wrong_first": 0
+   }
+  },
+  "new/combined/all": {
+   "three": {
+    "first": 9,
+    "pos": 10,
+    "neg": 8,
+    "both": 5,
+    "noise": 3,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 9,
+    "pos": 14,
+    "neg": 10,
+    "both": 8,
+    "noise": 6,
+    "wrong_first": 0
+   }
+  },
+  "new/combined/behavior": {
+   "three": {
+    "first": 6,
+    "pos": 8,
+    "neg": 4,
+    "both": 3,
+    "noise": 2,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 6,
+    "pos": 11,
+    "neg": 6,
+    "both": 5,
+    "noise": 4,
+    "wrong_first": 0
+   }
+  },
+  "new/combined/other": {
+   "three": {
+    "first": 3,
+    "pos": 2,
+    "neg": 4,
+    "both": 2,
+    "noise": 1,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 3,
+    "pos": 3,
+    "neg": 4,
+    "both": 3,
+    "noise": 2,
+    "wrong_first": 0
+   }
+  },
+  "new/extra/all": {
+   "three": {
+    "first": 8,
+    "pos": 9,
+    "neg": 8,
+    "both": 4,
+    "noise": 1,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 8,
+    "pos": 12,
+    "neg": 11,
+    "both": 8,
+    "noise": 2,
+    "wrong_first": 0
+   }
+  },
+  "new/extra/behavior": {
+   "three": {
+    "first": 4,
+    "pos": 7,
+    "neg": 4,
+    "both": 2,
+    "noise": 0,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 4,
+    "pos": 9,
+    "neg": 7,
+    "both": 5,
+    "noise": 1,
+    "wrong_first": 0
+   }
+  },
+  "new/extra/other": {
+   "three": {
+    "first": 4,
+    "pos": 2,
+    "neg": 4,
+    "both": 2,
+    "noise": 1,
+    "wrong_first": 0
+   },
+   "six": {
+    "first": 4,
+    "pos": 3,
+    "neg": 4,
+    "both": 3,
+    "noise": 1,
+    "wrong_first": 0
+   }
+  }
+ },
+ "real": [
+  14,
+  41,
+  25
+ ],
+ "null": [
+  2.01,
+  10.626666666666667,
+  5.113333333333333
+ ],
+ "null95": [
+  5.0,
+  17.0,
+  10.0
+ ],
+ "cases": [
+  {
+   "i": 0,
+   "case": "explicit",
+   "method": "plain",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     0,
+     88,
+     18
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     0,
+     88,
+     18,
+     33,
+     65,
+     10
+    ]
+   }
+  },
+  {
+   "i": 0,
+   "case": "explicit",
+   "method": "stance",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     0,
+     18,
+     110
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     0,
+     18,
+     110,
+     88,
+     89,
+     33
+    ]
+   }
+  },
+  {
+   "i": 0,
+   "case": "explicit",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     18,
+     89,
+     32
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     18,
+     89,
+     32,
+     36,
+     57,
+     81
+    ]
+   }
+  },
+  {
+   "i": 0,
+   "case": "explicit",
+   "method": "extra",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     18,
+     57,
+     36
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     18,
+     57,
+     36,
+     75,
+     66,
+     81
+    ]
+   }
+  },
+  {
+   "i": 0,
+   "case": "transfer",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     108,
+     0,
+     98
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     108,
+     0,
+     98,
+     51,
+     60,
+     33
+    ]
+   }
+  },
+  {
+   "i": 0,
+   "case": "transfer",
+   "method": "stance",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     108,
+     75,
+     114
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     108,
+     75,
+     114,
+     0,
+     18,
+     60
+    ]
+   }
+  },
+  {
+   "i": 0,
+   "case": "transfer",
+   "method": "options",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 1,
+    "ids": [
+     32,
+     18,
+     89
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 1,
+    "ids": [
+     32,
+     18,
+     89,
+     57,
+     81,
+     70
+    ]
+   }
+  },
+  {
+   "i": 0,
+   "case": "transfer",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     18,
+     75,
+     36
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     18,
+     75,
+     36,
+     32,
+     89,
+     57
+    ]
+   }
+  },
+  {
+   "i": 0,
+   "case": "transfer",
+   "method": "extra",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     18,
+     75,
+     57
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     18,
+     75,
+     57,
+     36,
+     114,
+     81
+    ]
+   }
+  },
+  {
+   "i": 0,
+   "case": "new",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     2,
+     18,
+     114
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     2,
+     18,
+     114,
+     99,
+     66,
+     123
+    ]
+   }
+  },
+  {
+   "i": 0,
+   "case": "new",
+   "method": "stance",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     2,
+     114,
+     18
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     2,
+     114,
+     18,
+     15,
+     70,
+     66
+    ]
+   }
+  },
+  {
+   "i": 0,
+   "case": "new",
+   "method": "options",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     18,
+     60,
+     57
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     18,
+     60,
+     57,
+     2,
+     89,
+     37
+    ]
+   }
+  },
+  {
+   "i": 0,
+   "case": "new",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     18,
+     2,
+     60
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     18,
+     2,
+     60,
+     89,
+     57,
+     37
+    ]
+   }
+  },
+  {
+   "i": 0,
+   "case": "new",
+   "method": "extra",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     18,
+     60,
+     2
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     18,
+     60,
+     2,
+     89,
+     81,
+     57
+    ]
+   }
+  },
+  {
+   "i": 1,
+   "case": "explicit",
+   "method": "plain",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     99,
+     66,
+     5
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     99,
+     66,
+     5,
+     10,
+     19,
+     36
+    ]
+   }
+  },
+  {
+   "i": 1,
+   "case": "explicit",
+   "method": "stance",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     99,
+     57,
+     66
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     99,
+     57,
+     66,
+     81,
+     19,
+     70
+    ]
+   }
+  },
+  {
+   "i": 1,
+   "case": "explicit",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     66,
+     18,
+     57
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     66,
+     18,
+     57,
+     2,
+     60,
+     75
+    ]
+   }
+  },
+  {
+   "i": 1,
+   "case": "explicit",
+   "method": "extra",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     18,
+     81
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     18,
+     81,
+     2,
+     66,
+     113
+    ]
+   }
+  },
+  {
+   "i": 1,
+   "case": "transfer",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     60,
+     99,
+     2
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     60,
+     99,
+     2,
+     66,
+     114,
+     87
+    ]
+   }
+  },
+  {
+   "i": 1,
+   "case": "transfer",
+   "method": "stance",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     2,
+     57,
+     66
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     2,
+     57,
+     66,
+     20,
+     120,
+     87
+    ]
+   }
+  },
+  {
+   "i": 1,
+   "case": "transfer",
+   "method": "options",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     18,
+     57,
+     66
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     18,
+     57,
+     66,
+     60,
+     2,
+     113
+    ]
+   }
+  },
+  {
+   "i": 1,
+   "case": "transfer",
+   "method": "combined",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     60,
+     18,
+     66
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     60,
+     18,
+     66,
+     2,
+     57,
+     114
+    ]
+   }
+  },
+  {
+   "i": 1,
+   "case": "transfer",
+   "method": "extra",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     18,
+     2,
+     60
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     18,
+     2,
+     60,
+     57,
+     113,
+     66
+    ]
+   }
+  },
+  {
+   "i": 1,
+   "case": "new",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     110,
+     89,
+     114
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     110,
+     89,
+     114,
+     36,
+     66,
+     93
+    ]
+   }
+  },
+  {
+   "i": 1,
+   "case": "new",
+   "method": "stance",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     110,
+     32,
+     57
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     110,
+     32,
+     57,
+     89,
+     66,
+     114
+    ]
+   }
+  },
+  {
+   "i": 1,
+   "case": "new",
+   "method": "options",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     70,
+     37,
+     19
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     70,
+     37,
+     19,
+     66,
+     75,
+     57
+    ]
+   }
+  },
+  {
+   "i": 1,
+   "case": "new",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     66,
+     75,
+     110
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     66,
+     75,
+     110,
+     70,
+     37,
+     19
+    ]
+   }
+  },
+  {
+   "i": 1,
+   "case": "new",
+   "method": "extra",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     75,
+     89
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     75,
+     89,
+     70,
+     37,
+     66
+    ]
+   }
+  },
+  {
+   "i": 2,
+   "case": "explicit",
+   "method": "plain",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     126,
+     23,
+     81
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     126,
+     23,
+     81,
+     65,
+     102,
+     88
+    ]
+   }
+  },
+  {
+   "i": 2,
+   "case": "explicit",
+   "method": "stance",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     81,
+     126,
+     23
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     81,
+     126,
+     23,
+     113,
+     2,
+     57
+    ]
+   }
+  },
+  {
+   "i": 2,
+   "case": "explicit",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     126,
+     113,
+     81
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     126,
+     113,
+     81,
+     102,
+     65,
+     57
+    ]
+   }
+  },
+  {
+   "i": 2,
+   "case": "explicit",
+   "method": "extra",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     57,
+     81
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     57,
+     81,
+     126,
+     102,
+     65
+    ]
+   }
+  },
+  {
+   "i": 2,
+   "case": "transfer",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     84,
+     49,
+     112
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     84,
+     49,
+     112,
+     66,
+     99,
+     127
+    ]
+   }
+  },
+  {
+   "i": 2,
+   "case": "transfer",
+   "method": "stance",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     84,
+     49,
+     37
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     84,
+     49,
+     37,
+     23,
+     66,
+     112
+    ]
+   }
+  },
+  {
+   "i": 2,
+   "case": "transfer",
+   "method": "options",
+   "three": {
+    "first": 0,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     126,
+     102
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     126,
+     102,
+     81,
+     57,
+     65
+    ]
+   }
+  },
+  {
+   "i": 2,
+   "case": "transfer",
+   "method": "combined",
+   "three": {
+    "first": 0,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     126,
+     102
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     126,
+     102,
+     81,
+     57,
+     66
+    ]
+   }
+  },
+  {
+   "i": 2,
+   "case": "transfer",
+   "method": "extra",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     57,
+     37
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     57,
+     37,
+     81,
+     126,
+     23
+    ]
+   }
+  },
+  {
+   "i": 2,
+   "case": "new",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     23,
+     2,
+     81
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     23,
+     2,
+     81,
+     113,
+     65,
+     126
+    ]
+   }
+  },
+  {
+   "i": 2,
+   "case": "new",
+   "method": "stance",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     2,
+     81,
+     23
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     2,
+     81,
+     23,
+     113,
+     59,
+     102
+    ]
+   }
+  },
+  {
+   "i": 2,
+   "case": "new",
+   "method": "options",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     81,
+     57,
+     113
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     81,
+     57,
+     113,
+     37,
+     19,
+     18
+    ]
+   }
+  },
+  {
+   "i": 2,
+   "case": "new",
+   "method": "combined",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     81,
+     113,
+     2
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     81,
+     113,
+     2,
+     57,
+     23,
+     65
+    ]
+   }
+  },
+  {
+   "i": 2,
+   "case": "new",
+   "method": "extra",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     81,
+     113,
+     23
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     81,
+     113,
+     23,
+     57,
+     120,
+     2
+    ]
+   }
+  },
+  {
+   "i": 3,
+   "case": "explicit",
+   "method": "plain",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     91,
+     99,
+     60
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     91,
+     99,
+     60,
+     37,
+     18,
+     2
+    ]
+   }
+  },
+  {
+   "i": 3,
+   "case": "explicit",
+   "method": "stance",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     91,
+     37,
+     60
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     91,
+     37,
+     60,
+     116,
+     113,
+     2
+    ]
+   }
+  },
+  {
+   "i": 3,
+   "case": "explicit",
+   "method": "combined",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     37,
+     91,
+     58
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     37,
+     91,
+     58,
+     57,
+     113,
+     94
+    ]
+   }
+  },
+  {
+   "i": 3,
+   "case": "explicit",
+   "method": "extra",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     37,
+     113,
+     91
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     37,
+     113,
+     91,
+     57,
+     2,
+     58
+    ]
+   }
+  },
+  {
+   "i": 3,
+   "case": "transfer",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     93,
+     8,
+     91
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     93,
+     8,
+     91,
+     79,
+     40,
+     110
+    ]
+   }
+  },
+  {
+   "i": 3,
+   "case": "transfer",
+   "method": "stance",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     8,
+     93,
+     91
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     8,
+     93,
+     91,
+     79,
+     25,
+     110
+    ]
+   }
+  },
+  {
+   "i": 3,
+   "case": "transfer",
+   "method": "options",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     37,
+     91,
+     57
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     37,
+     91,
+     57,
+     94,
+     120,
+     63
+    ]
+   }
+  },
+  {
+   "i": 3,
+   "case": "transfer",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     91,
+     37,
+     94
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     91,
+     37,
+     94,
+     48,
+     57,
+     63
+    ]
+   }
+  },
+  {
+   "i": 3,
+   "case": "transfer",
+   "method": "extra",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     91,
+     37,
+     113
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     91,
+     37,
+     113,
+     57,
+     94,
+     2
+    ]
+   }
+  },
+  {
+   "i": 3,
+   "case": "new",
+   "method": "plain",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     84,
+     56,
+     112
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     84,
+     56,
+     112,
+     8,
+     80,
+     65
+    ]
+   }
+  },
+  {
+   "i": 3,
+   "case": "new",
+   "method": "stance",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     84,
+     56,
+     63
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     84,
+     56,
+     63,
+     8,
+     71,
+     85
+    ]
+   }
+  },
+  {
+   "i": 3,
+   "case": "new",
+   "method": "options",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     74,
+     20,
+     94
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     74,
+     20,
+     94,
+     37,
+     120,
+     18
+    ]
+   }
+  },
+  {
+   "i": 3,
+   "case": "new",
+   "method": "combined",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     74,
+     20,
+     94
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     74,
+     20,
+     94,
+     37,
+     113,
+     84
+    ]
+   }
+  },
+  {
+   "i": 3,
+   "case": "new",
+   "method": "extra",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     74,
+     37,
+     20
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     74,
+     37,
+     20,
+     94,
+     120,
+     91
+    ]
+   }
+  },
+  {
+   "i": 4,
+   "case": "explicit",
+   "method": "plain",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     103,
+     114,
+     5
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     103,
+     114,
+     5,
+     36,
+     76,
+     57
+    ]
+   }
+  },
+  {
+   "i": 4,
+   "case": "explicit",
+   "method": "stance",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     81,
+     114
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     81,
+     114,
+     103,
+     59,
+     85
+    ]
+   }
+  },
+  {
+   "i": 4,
+   "case": "explicit",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     57,
+     103
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     57,
+     103,
+     2,
+     5,
+     15
+    ]
+   }
+  },
+  {
+   "i": 4,
+   "case": "explicit",
+   "method": "extra",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     113,
+     114
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     113,
+     114,
+     59,
+     103,
+     2
+    ]
+   }
+  },
+  {
+   "i": 4,
+   "case": "transfer",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     84,
+     106,
+     103
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     84,
+     106,
+     103,
+     60,
+     52,
+     9
+    ]
+   }
+  },
+  {
+   "i": 4,
+   "case": "transfer",
+   "method": "stance",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     103,
+     57,
+     84
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     103,
+     57,
+     84,
+     106,
+     66,
+     116
+    ]
+   }
+  },
+  {
+   "i": 4,
+   "case": "transfer",
+   "method": "options",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     2,
+     57
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     2,
+     57,
+     15,
+     103,
+     20
+    ]
+   }
+  },
+  {
+   "i": 4,
+   "case": "transfer",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     2,
+     103
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     2,
+     103,
+     57,
+     15,
+     114
+    ]
+   }
+  },
+  {
+   "i": 4,
+   "case": "transfer",
+   "method": "extra",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     113,
+     59
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     113,
+     59,
+     114,
+     2,
+     103
+    ]
+   }
+  },
+  {
+   "i": 4,
+   "case": "new",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 1,
+    "ids": [
+     5,
+     83,
+     82
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 1,
+    "ids": [
+     5,
+     83,
+     82,
+     103,
+     57,
+     88
+    ]
+   }
+  },
+  {
+   "i": 4,
+   "case": "new",
+   "method": "stance",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     5,
+     59
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     5,
+     59,
+     113,
+     32,
+     83
+    ]
+   }
+  },
+  {
+   "i": 4,
+   "case": "new",
+   "method": "options",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     57,
+     15
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     57,
+     15,
+     74,
+     2,
+     120
+    ]
+   }
+  },
+  {
+   "i": 4,
+   "case": "new",
+   "method": "combined",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     113,
+     103
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     113,
+     103,
+     15,
+     5,
+     74
+    ]
+   }
+  },
+  {
+   "i": 4,
+   "case": "new",
+   "method": "extra",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     113,
+     75
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     113,
+     75,
+     114,
+     74,
+     32
+    ]
+   }
+  },
+  {
+   "i": 5,
+   "case": "explicit",
+   "method": "plain",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     54,
+     22,
+     90
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     54,
+     22,
+     90,
+     59,
+     75,
+     42
+    ]
+   }
+  },
+  {
+   "i": 5,
+   "case": "explicit",
+   "method": "stance",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     54,
+     59,
+     22
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     54,
+     59,
+     22,
+     75,
+     90,
+     42
+    ]
+   }
+  },
+  {
+   "i": 5,
+   "case": "explicit",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     59,
+     22,
+     57
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     59,
+     22,
+     57,
+     75,
+     42,
+     54
+    ]
+   }
+  },
+  {
+   "i": 5,
+   "case": "explicit",
+   "method": "extra",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     59,
+     22,
+     57
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     59,
+     22,
+     57,
+     113,
+     79,
+     75
+    ]
+   }
+  },
+  {
+   "i": 5,
+   "case": "transfer",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     98,
+     27,
+     92
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     98,
+     27,
+     92,
+     42,
+     7,
+     5
+    ]
+   }
+  },
+  {
+   "i": 5,
+   "case": "transfer",
+   "method": "stance",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     59,
+     113,
+     54
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     59,
+     113,
+     54,
+     22,
+     11,
+     42
+    ]
+   }
+  },
+  {
+   "i": 5,
+   "case": "transfer",
+   "method": "options",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     59,
+     22,
+     57
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     59,
+     22,
+     57,
+     75,
+     42,
+     95
+    ]
+   }
+  },
+  {
+   "i": 5,
+   "case": "transfer",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     59,
+     22,
+     42
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     59,
+     22,
+     42,
+     57,
+     95,
+     90
+    ]
+   }
+  },
+  {
+   "i": 5,
+   "case": "transfer",
+   "method": "extra",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     59,
+     22,
+     42
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     59,
+     22,
+     42,
+     79,
+     57,
+     113
+    ]
+   }
+  },
+  {
+   "i": 5,
+   "case": "new",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 1,
+    "ids": [
+     106,
+     107,
+     84
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 1,
+    "ids": [
+     106,
+     107,
+     84,
+     95,
+     49,
+     8
+    ]
+   }
+  },
+  {
+   "i": 5,
+   "case": "new",
+   "method": "stance",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     59,
+     106,
+     11
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     59,
+     106,
+     11,
+     8,
+     57,
+     95
+    ]
+   }
+  },
+  {
+   "i": 5,
+   "case": "new",
+   "method": "options",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     59,
+     22,
+     42
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     59,
+     22,
+     42,
+     54,
+     75,
+     31
+    ]
+   }
+  },
+  {
+   "i": 5,
+   "case": "new",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     59,
+     22,
+     42
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     59,
+     22,
+     42,
+     54,
+     75,
+     31
+    ]
+   }
+  },
+  {
+   "i": 5,
+   "case": "new",
+   "method": "extra",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     59,
+     22,
+     54
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     59,
+     22,
+     54,
+     114,
+     75,
+     57
+    ]
+   }
+  },
+  {
+   "i": 6,
+   "case": "explicit",
+   "method": "plain",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     8,
+     113,
+     103
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     8,
+     113,
+     103,
+     79,
+     2,
+     57
+    ]
+   }
+  },
+  {
+   "i": 6,
+   "case": "explicit",
+   "method": "stance",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     8,
+     113,
+     103
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     8,
+     113,
+     103,
+     57,
+     2,
+     79
+    ]
+   }
+  },
+  {
+   "i": 6,
+   "case": "explicit",
+   "method": "combined",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     79,
+     8
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     79,
+     8,
+     60,
+     84,
+     74
+    ]
+   }
+  },
+  {
+   "i": 6,
+   "case": "explicit",
+   "method": "extra",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     8,
+     60
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     8,
+     60,
+     2,
+     18,
+     79
+    ]
+   }
+  },
+  {
+   "i": 6,
+   "case": "transfer",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     114,
+     79,
+     5
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     114,
+     79,
+     5,
+     8,
+     74,
+     25
+    ]
+   }
+  },
+  {
+   "i": 6,
+   "case": "transfer",
+   "method": "stance",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     114,
+     59,
+     79
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     114,
+     59,
+     79,
+     74,
+     2,
+     25
+    ]
+   }
+  },
+  {
+   "i": 6,
+   "case": "transfer",
+   "method": "options",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     60,
+     113,
+     79
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     60,
+     113,
+     79,
+     37,
+     18,
+     8
+    ]
+   }
+  },
+  {
+   "i": 6,
+   "case": "transfer",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     79,
+     60,
+     113
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     79,
+     60,
+     113,
+     8,
+     74,
+     84
+    ]
+   }
+  },
+  {
+   "i": 6,
+   "case": "transfer",
+   "method": "extra",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     60,
+     8
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     60,
+     8,
+     18,
+     79,
+     2
+    ]
+   }
+  },
+  {
+   "i": 6,
+   "case": "new",
+   "method": "plain",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     79,
+     74,
+     25
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     79,
+     74,
+     25,
+     105,
+     60,
+     65
+    ]
+   }
+  },
+  {
+   "i": 6,
+   "case": "new",
+   "method": "stance",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     79,
+     59,
+     25
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     79,
+     59,
+     25,
+     74,
+     2,
+     113
+    ]
+   }
+  },
+  {
+   "i": 6,
+   "case": "new",
+   "method": "options",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     2,
+     60
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     2,
+     60,
+     79,
+     18,
+     89
+    ]
+   }
+  },
+  {
+   "i": 6,
+   "case": "new",
+   "method": "combined",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     79,
+     2
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     79,
+     2,
+     60,
+     74,
+     18
+    ]
+   }
+  },
+  {
+   "i": 6,
+   "case": "new",
+   "method": "extra",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     79,
+     8
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     79,
+     8,
+     2,
+     60,
+     89
+    ]
+   }
+  },
+  {
+   "i": 7,
+   "case": "explicit",
+   "method": "plain",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     88,
+     32,
+     26
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     88,
+     32,
+     26,
+     84,
+     106,
+     18
+    ]
+   }
+  },
+  {
+   "i": 7,
+   "case": "explicit",
+   "method": "stance",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     88,
+     32,
+     106
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     88,
+     32,
+     106,
+     26,
+     37,
+     84
+    ]
+   }
+  },
+  {
+   "i": 7,
+   "case": "explicit",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     88,
+     18,
+     89
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     88,
+     18,
+     89,
+     32,
+     113,
+     81
+    ]
+   }
+  },
+  {
+   "i": 7,
+   "case": "explicit",
+   "method": "extra",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     88,
+     32
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     88,
+     32,
+     2,
+     18,
+     89
+    ]
+   }
+  },
+  {
+   "i": 7,
+   "case": "transfer",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     77,
+     88,
+     65
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     77,
+     88,
+     65,
+     63,
+     26,
+     114
+    ]
+   }
+  },
+  {
+   "i": 7,
+   "case": "transfer",
+   "method": "stance",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     88,
+     77,
+     113
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     88,
+     77,
+     113,
+     63,
+     114,
+     65
+    ]
+   }
+  },
+  {
+   "i": 7,
+   "case": "transfer",
+   "method": "options",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     88,
+     89,
+     18
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     88,
+     89,
+     18,
+     81,
+     2,
+     113
+    ]
+   }
+  },
+  {
+   "i": 7,
+   "case": "transfer",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     88,
+     18,
+     89
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     88,
+     18,
+     89,
+     113,
+     2,
+     32
+    ]
+   }
+  },
+  {
+   "i": 7,
+   "case": "transfer",
+   "method": "extra",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     2,
+     88
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     2,
+     88,
+     32,
+     18,
+     89
+    ]
+   }
+  },
+  {
+   "i": 7,
+   "case": "new",
+   "method": "plain",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     88,
+     113,
+     36
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     88,
+     113,
+     36,
+     18,
+     32,
+     114
+    ]
+   }
+  },
+  {
+   "i": 7,
+   "case": "new",
+   "method": "stance",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     88,
+     32
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     88,
+     32,
+     19,
+     18,
+     36
+    ]
+   }
+  },
+  {
+   "i": 7,
+   "case": "new",
+   "method": "options",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     88,
+     57,
+     75
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     88,
+     57,
+     75,
+     113,
+     32,
+     89
+    ]
+   }
+  },
+  {
+   "i": 7,
+   "case": "new",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     88,
+     113,
+     32
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     88,
+     113,
+     32,
+     18,
+     57,
+     75
+    ]
+   }
+  },
+  {
+   "i": 7,
+   "case": "new",
+   "method": "extra",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     60,
+     88
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     60,
+     88,
+     18,
+     89,
+     2
+    ]
+   }
+  },
+  {
+   "i": 8,
+   "case": "explicit",
+   "method": "plain",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     25,
+     85,
+     75
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     25,
+     85,
+     75,
+     64,
+     53,
+     110
+    ]
+   }
+  },
+  {
+   "i": 8,
+   "case": "explicit",
+   "method": "stance",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     25,
+     85,
+     75
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     25,
+     85,
+     75,
+     64,
+     57,
+     63
+    ]
+   }
+  },
+  {
+   "i": 8,
+   "case": "explicit",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     25,
+     85,
+     59
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     25,
+     85,
+     59,
+     120,
+     75,
+     31
+    ]
+   }
+  },
+  {
+   "i": 8,
+   "case": "explicit",
+   "method": "extra",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     25,
+     85,
+     120
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     25,
+     85,
+     120,
+     59,
+     75,
+     113
+    ]
+   }
+  },
+  {
+   "i": 8,
+   "case": "transfer",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     78,
+     65,
+     82
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     78,
+     65,
+     82,
+     112,
+     104,
+     2
+    ]
+   }
+  },
+  {
+   "i": 8,
+   "case": "transfer",
+   "method": "stance",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     78,
+     25,
+     19
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     78,
+     25,
+     19,
+     2,
+     16,
+     32
+    ]
+   }
+  },
+  {
+   "i": 8,
+   "case": "transfer",
+   "method": "options",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     25,
+     59,
+     85
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     25,
+     59,
+     85,
+     120,
+     31,
+     42
+    ]
+   }
+  },
+  {
+   "i": 8,
+   "case": "transfer",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     25,
+     59,
+     85
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     25,
+     59,
+     85,
+     120,
+     31,
+     42
+    ]
+   }
+  },
+  {
+   "i": 8,
+   "case": "transfer",
+   "method": "extra",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     25,
+     2,
+     59
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     25,
+     2,
+     59,
+     120,
+     113,
+     85
+    ]
+   }
+  },
+  {
+   "i": 8,
+   "case": "new",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     60,
+     104,
+     65
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     60,
+     104,
+     65,
+     106,
+     75,
+     84
+    ]
+   }
+  },
+  {
+   "i": 8,
+   "case": "new",
+   "method": "stance",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     60,
+     75,
+     113
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     60,
+     75,
+     113,
+     32,
+     65,
+     104
+    ]
+   }
+  },
+  {
+   "i": 8,
+   "case": "new",
+   "method": "options",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     120,
+     25,
+     31
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     120,
+     25,
+     31,
+     75,
+     59,
+     63
+    ]
+   }
+  },
+  {
+   "i": 8,
+   "case": "new",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     25,
+     120,
+     75
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     25,
+     120,
+     75,
+     31,
+     59,
+     32
+    ]
+   }
+  },
+  {
+   "i": 8,
+   "case": "new",
+   "method": "extra",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     25,
+     75,
+     120
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     25,
+     75,
+     120,
+     59,
+     31,
+     113
+    ]
+   }
+  },
+  {
+   "i": 9,
+   "case": "explicit",
+   "method": "plain",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     60,
+     5,
+     8
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     60,
+     5,
+     8,
+     75,
+     91,
+     25
+    ]
+   }
+  },
+  {
+   "i": 9,
+   "case": "explicit",
+   "method": "stance",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     11,
+     75
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     11,
+     75,
+     25,
+     8,
+     60
+    ]
+   }
+  },
+  {
+   "i": 9,
+   "case": "explicit",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     60,
+     36,
+     114
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     60,
+     36,
+     114,
+     113,
+     57,
+     2
+    ]
+   }
+  },
+  {
+   "i": 9,
+   "case": "explicit",
+   "method": "extra",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     114,
+     2
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     114,
+     2,
+     66,
+     113,
+     60
+    ]
+   }
+  },
+  {
+   "i": 9,
+   "case": "transfer",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     111,
+     109,
+     36
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     111,
+     109,
+     36,
+     114,
+     60,
+     73
+    ]
+   }
+  },
+  {
+   "i": 9,
+   "case": "transfer",
+   "method": "stance",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     36,
+     114,
+     81
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     36,
+     114,
+     81,
+     102,
+     111,
+     109
+    ]
+   }
+  },
+  {
+   "i": 9,
+   "case": "transfer",
+   "method": "options",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     36,
+     113
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     36,
+     113,
+     114,
+     60,
+     2
+    ]
+   }
+  },
+  {
+   "i": 9,
+   "case": "transfer",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     36,
+     57,
+     114
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     36,
+     57,
+     114,
+     60,
+     2,
+     113
+    ]
+   }
+  },
+  {
+   "i": 9,
+   "case": "transfer",
+   "method": "extra",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     114,
+     81
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     114,
+     81,
+     36,
+     2,
+     18
+    ]
+   }
+  },
+  {
+   "i": 9,
+   "case": "new",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     79,
+     113,
+     74
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     79,
+     113,
+     74,
+     2,
+     60,
+     8
+    ]
+   }
+  },
+  {
+   "i": 9,
+   "case": "new",
+   "method": "stance",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     79,
+     2
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     79,
+     2,
+     91,
+     58,
+     48
+    ]
+   }
+  },
+  {
+   "i": 9,
+   "case": "new",
+   "method": "options",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     37,
+     116,
+     89
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     37,
+     116,
+     89,
+     75,
+     113,
+     103
+    ]
+   }
+  },
+  {
+   "i": 9,
+   "case": "new",
+   "method": "combined",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     37,
+     116
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     37,
+     116,
+     89,
+     75,
+     2
+    ]
+   }
+  },
+  {
+   "i": 9,
+   "case": "new",
+   "method": "extra",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     116,
+     37
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     113,
+     116,
+     37,
+     57,
+     75,
+     2
+    ]
+   }
+  },
+  {
+   "i": 10,
+   "case": "explicit",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     126,
+     65,
+     75
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     126,
+     65,
+     75,
+     81,
+     1,
+     102
+    ]
+   }
+  },
+  {
+   "i": 10,
+   "case": "explicit",
+   "method": "stance",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     81,
+     57,
+     75
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     81,
+     57,
+     75,
+     102,
+     66,
+     36
+    ]
+   }
+  },
+  {
+   "i": 10,
+   "case": "explicit",
+   "method": "combined",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     66,
+     75
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     66,
+     75,
+     81,
+     18,
+     114
+    ]
+   }
+  },
+  {
+   "i": 10,
+   "case": "explicit",
+   "method": "extra",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     75,
+     66
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     75,
+     66,
+     114,
+     81,
+     19
+    ]
+   }
+  },
+  {
+   "i": 10,
+   "case": "transfer",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     123,
+     60,
+     2
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     123,
+     60,
+     2,
+     114,
+     99,
+     33
+    ]
+   }
+  },
+  {
+   "i": 10,
+   "case": "transfer",
+   "method": "stance",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     2,
+     123,
+     114
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     2,
+     123,
+     114,
+     57,
+     60,
+     75
+    ]
+   }
+  },
+  {
+   "i": 10,
+   "case": "transfer",
+   "method": "options",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     66,
+     75
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     66,
+     75,
+     81,
+     19,
+     18
+    ]
+   }
+  },
+  {
+   "i": 10,
+   "case": "transfer",
+   "method": "combined",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     66,
+     57,
+     75
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     66,
+     57,
+     75,
+     18,
+     114,
+     110
+    ]
+   }
+  },
+  {
+   "i": 10,
+   "case": "transfer",
+   "method": "extra",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     66,
+     75
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     66,
+     75,
+     114,
+     19,
+     110
+    ]
+   }
+  },
+  {
+   "i": 10,
+   "case": "new",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     114,
+     99,
+     75
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     114,
+     99,
+     75,
+     60,
+     57,
+     66
+    ]
+   }
+  },
+  {
+   "i": 10,
+   "case": "new",
+   "method": "stance",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     114,
+     57,
+     75
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     114,
+     57,
+     75,
+     37,
+     19,
+     81
+    ]
+   }
+  },
+  {
+   "i": 10,
+   "case": "new",
+   "method": "options",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     66,
+     81
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     66,
+     81,
+     18,
+     113,
+     76
+    ]
+   }
+  },
+  {
+   "i": 10,
+   "case": "new",
+   "method": "combined",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     66,
+     18
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     66,
+     18,
+     81,
+     114,
+     75
+    ]
+   }
+  },
+  {
+   "i": 10,
+   "case": "new",
+   "method": "extra",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     66,
+     75
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     66,
+     75,
+     18,
+     81,
+     113
+    ]
+   }
+  },
+  {
+   "i": 11,
+   "case": "explicit",
+   "method": "plain",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     114,
+     75,
+     57
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     114,
+     75,
+     57,
+     66,
+     19,
+     18
+    ]
+   }
+  },
+  {
+   "i": 11,
+   "case": "explicit",
+   "method": "stance",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     114,
+     57,
+     75
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     114,
+     57,
+     75,
+     19,
+     66,
+     25
+    ]
+   }
+  },
+  {
+   "i": 11,
+   "case": "explicit",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     75,
+     19
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     75,
+     19,
+     114,
+     59,
+     66
+    ]
+   }
+  },
+  {
+   "i": 11,
+   "case": "explicit",
+   "method": "extra",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     75,
+     19
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     75,
+     19,
+     59,
+     114,
+     113
+    ]
+   }
+  },
+  {
+   "i": 11,
+   "case": "transfer",
+   "method": "plain",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     66,
+     114
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     66,
+     114,
+     39,
+     19,
+     103
+    ]
+   }
+  },
+  {
+   "i": 11,
+   "case": "transfer",
+   "method": "stance",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     66,
+     114
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     66,
+     114,
+     19,
+     75,
+     103
+    ]
+   }
+  },
+  {
+   "i": 11,
+   "case": "transfer",
+   "method": "options",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     59,
+     75
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     59,
+     75,
+     19,
+     16,
+     114
+    ]
+   }
+  },
+  {
+   "i": 11,
+   "case": "transfer",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     75,
+     19
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     75,
+     19,
+     59,
+     114,
+     66
+    ]
+   }
+  },
+  {
+   "i": 11,
+   "case": "transfer",
+   "method": "extra",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     19,
+     59
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     19,
+     59,
+     75,
+     114,
+     31
+    ]
+   }
+  },
+  {
+   "i": 11,
+   "case": "new",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     66,
+     114,
+     57
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     66,
+     114,
+     57,
+     18,
+     36,
+     122
+    ]
+   }
+  },
+  {
+   "i": 11,
+   "case": "new",
+   "method": "stance",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     66,
+     114
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     66,
+     114,
+     113,
+     19,
+     18
+    ]
+   }
+  },
+  {
+   "i": 11,
+   "case": "new",
+   "method": "options",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     19,
+     59
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     19,
+     59,
+     66,
+     75,
+     114
+    ]
+   }
+  },
+  {
+   "i": 11,
+   "case": "new",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     66,
+     19
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     66,
+     19,
+     114,
+     75,
+     59
+    ]
+   }
+  },
+  {
+   "i": 11,
+   "case": "new",
+   "method": "extra",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     66,
+     114
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     57,
+     66,
+     114,
+     19,
+     59,
+     75
+    ]
+   }
+  },
+  {
+   "i": 12,
+   "case": "explicit",
+   "method": "plain",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     31,
+     94,
+     32
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     31,
+     94,
+     32,
+     113,
+     71,
+     23
+    ]
+   }
+  },
+  {
+   "i": 12,
+   "case": "explicit",
+   "method": "stance",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     31,
+     71,
+     23
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     31,
+     71,
+     23,
+     32,
+     113,
+     94
+    ]
+   }
+  },
+  {
+   "i": 12,
+   "case": "explicit",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     31,
+     71,
+     94
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     31,
+     71,
+     94,
+     50,
+     68,
+     120
+    ]
+   }
+  },
+  {
+   "i": 12,
+   "case": "explicit",
+   "method": "extra",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     31,
+     71,
+     94
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     31,
+     71,
+     94,
+     120,
+     57,
+     70
+    ]
+   }
+  },
+  {
+   "i": 12,
+   "case": "transfer",
+   "method": "plain",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     127,
+     65,
+     46
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     127,
+     65,
+     46,
+     23,
+     32,
+     89
+    ]
+   }
+  },
+  {
+   "i": 12,
+   "case": "transfer",
+   "method": "stance",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     23,
+     71,
+     32
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     23,
+     71,
+     32,
+     127,
+     68,
+     31
+    ]
+   }
+  },
+  {
+   "i": 12,
+   "case": "transfer",
+   "method": "options",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     71,
+     31,
+     94
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     71,
+     31,
+     94,
+     50,
+     120,
+     68
+    ]
+   }
+  },
+  {
+   "i": 12,
+   "case": "transfer",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     71,
+     31,
+     94
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     71,
+     31,
+     94,
+     50,
+     68,
+     127
+    ]
+   }
+  },
+  {
+   "i": 12,
+   "case": "transfer",
+   "method": "extra",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     71,
+     31,
+     89
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     71,
+     31,
+     89,
+     94,
+     59,
+     120
+    ]
+   }
+  },
+  {
+   "i": 12,
+   "case": "new",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     69,
+     127,
+     23
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     69,
+     127,
+     23,
+     31,
+     102,
+     94
+    ]
+   }
+  },
+  {
+   "i": 12,
+   "case": "new",
+   "method": "stance",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     127,
+     69,
+     23
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     127,
+     69,
+     23,
+     31,
+     57,
+     71
+    ]
+   }
+  },
+  {
+   "i": 12,
+   "case": "new",
+   "method": "options",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     50,
+     94,
+     71
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     50,
+     94,
+     71,
+     31,
+     120,
+     70
+    ]
+   }
+  },
+  {
+   "i": 12,
+   "case": "new",
+   "method": "combined",
+   "three": {
+    "first": 0,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     94,
+     31,
+     50
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     94,
+     31,
+     50,
+     71,
+     120,
+     57
+    ]
+   }
+  },
+  {
+   "i": 12,
+   "case": "new",
+   "method": "extra",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     50,
+     31,
+     71
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     50,
+     31,
+     71,
+     120,
+     57,
+     94
+    ]
+   }
+  },
+  {
+   "i": 13,
+   "case": "explicit",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     31,
+     94,
+     120
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     31,
+     94,
+     120,
+     32,
+     74,
+     113
+    ]
+   }
+  },
+  {
+   "i": 13,
+   "case": "explicit",
+   "method": "stance",
+   "three": {
+    "first": 0,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     31,
+     94,
+     120
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     31,
+     94,
+     120,
+     32,
+     113,
+     63
+    ]
+   }
+  },
+  {
+   "i": 13,
+   "case": "explicit",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     120,
+     57,
+     89
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     120,
+     57,
+     89,
+     31,
+     59,
+     113
+    ]
+   }
+  },
+  {
+   "i": 13,
+   "case": "explicit",
+   "method": "extra",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     120,
+     74,
+     57
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     120,
+     74,
+     57,
+     59,
+     31,
+     63
+    ]
+   }
+  },
+  {
+   "i": 13,
+   "case": "transfer",
+   "method": "plain",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     120,
+     21,
+     112
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     120,
+     21,
+     112,
+     65,
+     86,
+     2
+    ]
+   }
+  },
+  {
+   "i": 13,
+   "case": "transfer",
+   "method": "stance",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     120,
+     44,
+     2
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     120,
+     44,
+     2,
+     21,
+     113,
+     32
+    ]
+   }
+  },
+  {
+   "i": 13,
+   "case": "transfer",
+   "method": "options",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     89,
+     57,
+     120
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     89,
+     57,
+     120,
+     59,
+     6,
+     81
+    ]
+   }
+  },
+  {
+   "i": 13,
+   "case": "transfer",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     120,
+     89,
+     57
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     120,
+     89,
+     57,
+     59,
+     113,
+     44
+    ]
+   }
+  },
+  {
+   "i": 13,
+   "case": "transfer",
+   "method": "extra",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     120,
+     59,
+     57
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     120,
+     59,
+     57,
+     89,
+     74,
+     113
+    ]
+   }
+  },
+  {
+   "i": 13,
+   "case": "new",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 1,
+    "ids": [
+     73,
+     80,
+     63
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 1,
+    "ids": [
+     73,
+     80,
+     63,
+     65,
+     127,
+     121
+    ]
+   }
+  },
+  {
+   "i": 13,
+   "case": "new",
+   "method": "stance",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     63,
+     127,
+     85
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     63,
+     127,
+     85,
+     94,
+     73,
+     2
+    ]
+   }
+  },
+  {
+   "i": 13,
+   "case": "new",
+   "method": "options",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     120,
+     44,
+     75
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     120,
+     44,
+     75,
+     20,
+     71,
+     13
+    ]
+   }
+  },
+  {
+   "i": 13,
+   "case": "new",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     120,
+     2,
+     44
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     120,
+     2,
+     44,
+     75,
+     20,
+     63
+    ]
+   }
+  },
+  {
+   "i": 13,
+   "case": "new",
+   "method": "extra",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     120,
+     59,
+     44
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     120,
+     59,
+     44,
+     31,
+     71,
+     113
+    ]
+   }
+  },
+  {
+   "i": 14,
+   "case": "explicit",
+   "method": "plain",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     63,
+     74,
+     5
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     63,
+     74,
+     5,
+     101,
+     77,
+     113
+    ]
+   }
+  },
+  {
+   "i": 14,
+   "case": "explicit",
+   "method": "stance",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     63,
+     113,
+     74
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     63,
+     113,
+     74,
+     31,
+     25,
+     15
+    ]
+   }
+  },
+  {
+   "i": 14,
+   "case": "explicit",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     63,
+     74,
+     101
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     63,
+     74,
+     101,
+     37,
+     113,
+     120
+    ]
+   }
+  },
+  {
+   "i": 14,
+   "case": "explicit",
+   "method": "extra",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     63,
+     74,
+     37
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     63,
+     74,
+     37,
+     113,
+     120,
+     101
+    ]
+   }
+  },
+  {
+   "i": 14,
+   "case": "transfer",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     124,
+     60,
+     65
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     124,
+     60,
+     65,
+     23,
+     114,
+     87
+    ]
+   }
+  },
+  {
+   "i": 14,
+   "case": "transfer",
+   "method": "stance",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     124,
+     34,
+     37
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     124,
+     34,
+     37,
+     23,
+     2,
+     57
+    ]
+   }
+  },
+  {
+   "i": 14,
+   "case": "transfer",
+   "method": "options",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     63,
+     74,
+     37
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     63,
+     74,
+     37,
+     120,
+     71,
+     79
+    ]
+   }
+  },
+  {
+   "i": 14,
+   "case": "transfer",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     63,
+     74,
+     37
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     63,
+     74,
+     37,
+     120,
+     113,
+     71
+    ]
+   }
+  },
+  {
+   "i": 14,
+   "case": "transfer",
+   "method": "extra",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     63,
+     37,
+     23
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     63,
+     37,
+     23,
+     74,
+     120,
+     113
+    ]
+   }
+  },
+  {
+   "i": 14,
+   "case": "new",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     65,
+     63,
+     113
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     65,
+     63,
+     113,
+     119,
+     124,
+     102
+    ]
+   }
+  },
+  {
+   "i": 14,
+   "case": "new",
+   "method": "stance",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     65,
+     119,
+     113
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     65,
+     119,
+     113,
+     63,
+     57,
+     102
+    ]
+   }
+  },
+  {
+   "i": 14,
+   "case": "new",
+   "method": "options",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     101,
+     63,
+     45
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     101,
+     63,
+     45,
+     37,
+     74,
+     20
+    ]
+   }
+  },
+  {
+   "i": 14,
+   "case": "new",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     63,
+     101,
+     45
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     63,
+     101,
+     45,
+     74,
+     37,
+     113
+    ]
+   }
+  },
+  {
+   "i": 14,
+   "case": "new",
+   "method": "extra",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     63,
+     101,
+     74
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     63,
+     101,
+     74,
+     113,
+     37,
+     120
+    ]
+   }
+  },
+  {
+   "i": 15,
+   "case": "explicit",
+   "method": "plain",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     23,
+     65,
+     88
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     23,
+     65,
+     88,
+     113,
+     18,
+     87
+    ]
+   }
+  },
+  {
+   "i": 15,
+   "case": "explicit",
+   "method": "stance",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     23,
+     65,
+     20
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     23,
+     65,
+     20,
+     113,
+     57,
+     18
+    ]
+   }
+  },
+  {
+   "i": 15,
+   "case": "explicit",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     23,
+     20,
+     57
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     23,
+     20,
+     57,
+     113,
+     37,
+     50
+    ]
+   }
+  },
+  {
+   "i": 15,
+   "case": "explicit",
+   "method": "extra",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     23,
+     57,
+     113
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     23,
+     57,
+     113,
+     20,
+     37,
+     89
+    ]
+   }
+  },
+  {
+   "i": 15,
+   "case": "transfer",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     69,
+     127,
+     79
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     69,
+     127,
+     79,
+     60,
+     8,
+     84
+    ]
+   }
+  },
+  {
+   "i": 15,
+   "case": "transfer",
+   "method": "stance",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     69,
+     127,
+     79
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 1,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     69,
+     127,
+     79,
+     23,
+     2,
+     60
+    ]
+   }
+  },
+  {
+   "i": 15,
+   "case": "transfer",
+   "method": "options",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     23,
+     37,
+     50
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     23,
+     37,
+     50,
+     20,
+     57,
+     120
+    ]
+   }
+  },
+  {
+   "i": 15,
+   "case": "transfer",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     23,
+     37,
+     50
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     23,
+     37,
+     50,
+     20,
+     57,
+     94
+    ]
+   }
+  },
+  {
+   "i": 15,
+   "case": "transfer",
+   "method": "extra",
+   "three": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     23,
+     57,
+     37
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     23,
+     57,
+     37,
+     89,
+     113,
+     20
+    ]
+   }
+  },
+  {
+   "i": 15,
+   "case": "new",
+   "method": "plain",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     15,
+     79,
+     114
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     15,
+     79,
+     114,
+     54,
+     60,
+     17
+    ]
+   }
+  },
+  {
+   "i": 15,
+   "case": "new",
+   "method": "stance",
+   "three": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     114,
+     54,
+     79
+    ]
+   },
+   "six": {
+    "first": 0,
+    "both": 0,
+    "pos": 0,
+    "neg": 0,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     114,
+     54,
+     79,
+     15,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "i": 15,
+   "case": "new",
+   "method": "options",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     37,
+     20,
+     120
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     37,
+     20,
+     120,
+     89,
+     23,
+     49
+    ]
+   }
+  },
+  {
+   "i": 15,
+   "case": "new",
+   "method": "combined",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     37,
+     20,
+     89
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 1,
+    "wrong_first": 0,
+    "ids": [
+     37,
+     20,
+     89,
+     120,
+     23,
+     49
+    ]
+   }
+  },
+  {
+   "i": 15,
+   "case": "new",
+   "method": "extra",
+   "three": {
+    "first": 1,
+    "both": 0,
+    "pos": 0,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     37,
+     20,
+     120
+    ]
+   },
+   "six": {
+    "first": 1,
+    "both": 1,
+    "pos": 1,
+    "neg": 1,
+    "noise": 0,
+    "wrong_first": 0,
+    "ids": [
+     37,
+     20,
+     120,
+     59,
+     57,
+     23
+    ]
+   }
+  }
+ ]
+}

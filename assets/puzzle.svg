@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="404" viewBox="0 0 1000 404" role="img" aria-labelledby="title desc">
+<title id="title">一句新问题，怎样找到两条旧偏好？</title>
+<desc id="desc">解谜问题通过四个查询短语与原问题共同检索，前三条结果里有两条直接相关的证据和一条干扰。</desc>
+<defs>
+<marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#598c88"/></marker>
+</defs>
+<rect width="1000" height="404" rx="18" fill="#102d35"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<g font-size="17" fill="#97c9c3" letter-spacing="2"><text x="36" y="48">01　新场景</text><text x="320" y="48">02　检索短语</text><text x="614" y="48">03　返回的旧消息</text></g>
+<path d="M36 70H964" stroke="#36555b"/>
+<path d="M250 192H276V117H301 M276 169H301 M276 221H301 M276 192V273H301" stroke="#598c88" stroke-width="2" fill="none"/>
+<g fill="#f3f7ee" font-size="25" font-weight="bold"><text x="36" y="179">陪我解谜，</text><text x="36" y="218">怎么给提示？</text></g>
+<g fill="#21454c"><rect x="310" y="94" width="196" height="44" rx="9"/><rect x="310" y="146" width="196" height="44" rx="9"/><rect x="310" y="198" width="196" height="44" rx="9"/><rect x="310" y="250" width="196" height="44" rx="9"/></g>
+<g text-anchor="middle" font-size="20" fill="#e5faf6"><text x="408" y="124">先给轻提示</text><text x="408" y="176">逐步加深</text><text x="408" y="228">等我尝试</text><text x="408" y="280">不直接揭底</text></g>
+<path d="M522 194H590" stroke="#598c88" stroke-width="2" marker-end="url(#arrow)"/>
+<g font-size="19"><g fill="#a8f3d9"><text x="614" y="121">1　遇到难题先让我试一下</text><text x="614" y="274">3　别一开始就把答案告诉我</text></g><text x="614" y="198" fill="#b1c0c6">2　拿不准请清楚标明推测</text></g>
+<path d="M614 155H964M614 232H964M36 319H964" stroke="#36555b"/>
+<text x="36" y="367" font-size="18" fill="#f7d699">读到第 1 条和第 3 条，助手就有依据先给线索，把解题的机会留给用户。</text>
+</g></svg>

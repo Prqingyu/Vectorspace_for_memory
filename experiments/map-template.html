@@ -1,0 +1,44 @@
+<!doctype html><html lang=zh><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>语义方向实验</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:32px 4%;max-width:1150px;color:#172d38;background:#f6f6f1;font:15px/1.6 system-ui,"Microsoft Yahei"}small{letter-spacing:2px;color:#476579}h1{font-size:30px;margin:5px 0}p{margin:6px 0 15px}button,select{font:inherit;background:white;border:1px solid #bbc6c6;border-radius:7px;padding:7px 12px;color:inherit;margin:3px;cursor:pointer}button.on{background:#173c4b;color:white}main{display:grid;grid-template-columns:2fr 1fr;gap:22px;margin:15px 0}svg{width:100%;background:white;border-radius:14px}aside{padding:18px;background:#e6eeec;border-radius:14px}h2{font-size:19px;margin:0 0 8px}b{font-size:23px}text{fill:#4c6370;font-size:14px}circle{cursor:pointer}circle:hover{stroke:#172d38;stroke-width:3}#key span{margin-right:12px}#detail{min-height:100px}summary{cursor:pointer} @media(max-width:740px){main{grid-template-columns:1fr}body{padding:18px}}
+</style>
+<small>向量地图　/　合成实验 01</small><h1>同一个意图，在空间里往哪走？</h1>
+<p>选择一种说法，再点选图中的短句。颜色代表预期意图，位置来自固定方向上的投影。</p>
+<div id="controls"></div><div id="key"></div>
+<main><svg id="plot" viewBox="0 0 620 540"></svg><aside><h2 id="mode"></h2><b id="score"></b><p id="note"></p><hr><div id="detail"></div><div id="other"></div></aside></main>
+<details open><summary>如何读这张图</summary><p>前三页共用同一坐标范围。横轴向右代表放大，纵轴向上代表增加细节。每句只判它所属的一个方向，另一维不计对错。两条轴来自独立短语的均值差，内积约 0.537，并不正交。坐标不是原空间中的完整距离。压缩意图由人工给定，不涉及自动推断。</p>
+<p>最后一页用正交化后的方向显式写入两位信号。先移除原向量在两个方向上的分量，再加入 ±ε 并归一化。这里四个角各重合 32 个样本，坐标轴换为实际写入分量。相反角向量的余弦相似度衡量它们有多接近。试验使用同一基底读写，未测试换模型或反复改写。</p></details>
+<script>
+const data=DATAHERE,by=id=>document.getElementById(id),colors=['#007e74','#7356c4','#c55122','#2764ae'],labels=['放大字号','缩小字号','补充细节','删减细节'],modes=['直接要求','反向抱怨','压缩意图','写入两位方向'],points=data.points
+let stage=0,selected=0,eps=.01
+const max=Math.max(...points.flatMap(p=>[Math.abs(p[4]),Math.abs(p[5])]))*1.12
+function detail(i){
+selected=i
+if(stage===3)return
+let p=points[stage*32+i],good=p[4+Math.floor(p[2]/2)]*(p[2]%2?-1:1)>0
+by('detail').innerHTML='<h2>'+p[3]+'</h2>预期为'+labels[p[2]]+'，投影'+(good?'同向':'反向')+'<br>坐标　'+p[4].toFixed(3)+'，'+p[5].toFixed(3)
+by('other').innerHTML=modes.slice(0,3).map((s,j)=>s+' · '+points[j*32+i][3]).join('<br>')
+}
+function draw(){
+const code=stage===3
+by('controls').innerHTML=modes.map((s,i)=>'<button class="'+(i===stage?'on':'')+'" onclick="stage='+i+';draw()">'+s+'</button>').join('')
+by('key').innerHTML=code?'写入强度 '+[.002,.01,.04].map(v=>'<button class="'+(v===eps?'on':'')+'" onclick="eps='+v+';draw()">'+v+'</button>').join(''):labels.map((s,i)=>'<span style="color:'+colors[i]+'">● '+s+'</span>').join('')
+let svg=''
+for(let i=-4;i<=4;i++)svg+='<path d="M'+(310+i*55)+' 50v440 M90 '+(270+i*55)+'h440" stroke="'+(i?'#eef2f2':'#647884')+'"/>'
+svg+='<text x="310" y="30" text-anchor="middle">更多细节 ↑</text><text x="310" y="519" text-anchor="middle">更少细节 ↓</text><text x="18" y="275">← 缩小</text><text x="548" y="275">放大 →</text>'
+by('mode').textContent=modes[stage]
+if(!code){
+points.slice(stage*32,stage*32+32).forEach((p,i)=>{svg+='<circle cx="'+(310+220*p[4]/max)+'" cy="'+(270-220*p[5]/max)+'" r="'+(i===selected?9:6)+'" fill="'+colors[p[2]]+'" opacity=".82" stroke="white" onclick="detail('+i+');draw()"><title>'+p[3]+'</title></circle>'})
+by('score').textContent=data.metrics.L2[stage][0]+' / 32 同向'
+by('note').textContent=['直接说要怎样改。固定的两端能区分大多数要求。','说出当前问题，意图通常指向相反一侧。','给定真实意图后统一措辞，验证方向可以表达什么。'][stage]
+detail(selected)
+}else{
+let c=data.code[String(eps)],v=eps/Math.sqrt(1+2*eps*eps)
+for(let a of [-1,1])for(let b of [-1,1]){let x=310+a*v*4900,y=270-b*v*4900;svg+='<circle cx="'+x+'" cy="'+y+'" r="7" fill="#007e74"/><text text-anchor="middle" x="'+(x+a*47)+'" y="'+(y-b*15)+'">'+(a>0?'大':'小')+' / '+(b>0?'详':'简')+'</text>'}
+by('score').textContent=c[3].toFixed(6)+' 余弦'
+by('note').textContent='相同底向量，两个方向同时反转。每个角有 32 条编码。'
+by('detail').innerHTML='两位同时读对<br>浮点　'+c[0]+' / 128<br>INT8　'+c[1]+' / 128<br>INT4　'+c[2]+' / 128'
+by('other').textContent='每轴写入分量 ±'+v.toFixed(5)+'。量化按每条向量的绝对最大值缩放。'}
+by('plot').innerHTML=svg}
+draw()
+</script></html>

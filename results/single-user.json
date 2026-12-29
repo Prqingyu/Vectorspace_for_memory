@@ -1,0 +1,3362 @@
+[
+ {
+  "query": "耳机的颜色怎么选",
+  "method": "plain",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "耳机需要充电",
+   "键盘：我不喜欢黑色",
+   "机箱：我喜欢白色"
+  ]
+ },
+ {
+  "query": "耳机的颜色怎么选",
+  "method": "stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "外壳：我讨厌黑色",
+   "桌板：我偏爱白色"
+  ]
+ },
+ {
+  "query": "耳机的颜色怎么选",
+  "method": "option",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "机箱：我喜欢白色",
+   "键盘：我不喜欢黑色",
+   "桌板：我偏爱白色"
+  ]
+ },
+ {
+  "query": "耳机的颜色怎么选",
+  "method": "option_stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "机箱：我喜欢白色",
+   "外壳：我讨厌黑色",
+   "茶几：我喜欢木质"
+  ]
+ },
+ {
+  "query": "耳机的颜色怎么选",
+  "method": "plain",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "耳机需要充电",
+   "键盘：我不喜欢黑色",
+   "机箱：我喜欢白色",
+   "外壳：我讨厌黑色",
+   "茶几：我喜欢木质",
+   "游戏菜单要简洁"
+  ]
+ },
+ {
+  "query": "耳机的颜色怎么选",
+  "method": "stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "外壳：我讨厌黑色",
+   "桌板：我偏爱白色",
+   "键盘：我不喜欢黑色",
+   "机箱：我喜欢白色",
+   "书桌：我讨厌塑料"
+  ]
+ },
+ {
+  "query": "耳机的颜色怎么选",
+  "method": "option",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "机箱：我喜欢白色",
+   "键盘：我不喜欢黑色",
+   "桌板：我偏爱白色",
+   "外壳：我讨厌黑色",
+   "茶几：我喜欢木质",
+   "黑色墨水快没了"
+  ]
+ },
+ {
+  "query": "耳机的颜色怎么选",
+  "method": "option_stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "机箱：我喜欢白色",
+   "外壳：我讨厌黑色",
+   "茶几：我喜欢木质",
+   "键盘：我不喜欢黑色",
+   "桌板：我偏爱白色",
+   "报告：我喜欢宋体"
+  ]
+ },
+ {
+  "query": "背包的颜色怎么选",
+  "method": "plain",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "背包拉链坏了",
+   "机箱：我喜欢白色",
+   "外壳：我讨厌黑色"
+  ]
+ },
+ {
+  "query": "背包的颜色怎么选",
+  "method": "stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "外壳：我讨厌黑色",
+   "桌板：我偏爱白色"
+  ]
+ },
+ {
+  "query": "背包的颜色怎么选",
+  "method": "option",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "机箱：我喜欢白色",
+   "键盘：我不喜欢黑色",
+   "桌板：我偏爱白色"
+  ]
+ },
+ {
+  "query": "背包的颜色怎么选",
+  "method": "option_stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "机箱：我喜欢白色",
+   "外壳：我讨厌黑色",
+   "茶几：我喜欢木质"
+  ]
+ },
+ {
+  "query": "背包的颜色怎么选",
+  "method": "plain",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "背包拉链坏了",
+   "机箱：我喜欢白色",
+   "外壳：我讨厌黑色",
+   "键盘：我不喜欢黑色",
+   "游戏菜单要简洁",
+   "面条：我喜欢微酸"
+  ]
+ },
+ {
+  "query": "背包的颜色怎么选",
+  "method": "stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "外壳：我讨厌黑色",
+   "桌板：我偏爱白色",
+   "键盘：我不喜欢黑色",
+   "机箱：我喜欢白色",
+   "书桌：我讨厌塑料"
+  ]
+ },
+ {
+  "query": "背包的颜色怎么选",
+  "method": "option",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "机箱：我喜欢白色",
+   "键盘：我不喜欢黑色",
+   "桌板：我偏爱白色",
+   "外壳：我讨厌黑色",
+   "茶几：我喜欢木质",
+   "黑色墨水快没了"
+  ]
+ },
+ {
+  "query": "背包的颜色怎么选",
+  "method": "option_stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "机箱：我喜欢白色",
+   "外壳：我讨厌黑色",
+   "茶几：我喜欢木质",
+   "键盘：我不喜欢黑色",
+   "桌板：我偏爱白色",
+   "报告：我喜欢宋体"
+  ]
+ },
+ {
+  "query": "书架的颜色怎么选",
+  "method": "plain",
+  "limit": 3,
+  "positive": false,
+  "negative": false,
+  "both": false,
+  "result": null,
+  "correct": false,
+  "bad": false,
+  "evidence": [
+   "书架需要组装",
+   "书桌：我讨厌塑料",
+   "茶几：我喜欢木质"
+  ]
+ },
+ {
+  "query": "书架的颜色怎么选",
+  "method": "stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "外壳：我讨厌黑色",
+   "桌板：我偏爱白色"
+  ]
+ },
+ {
+  "query": "书架的颜色怎么选",
+  "method": "option",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "机箱：我喜欢白色",
+   "键盘：我不喜欢黑色",
+   "桌板：我偏爱白色"
+  ]
+ },
+ {
+  "query": "书架的颜色怎么选",
+  "method": "option_stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "机箱：我喜欢白色",
+   "外壳：我讨厌黑色",
+   "茶几：我喜欢木质"
+  ]
+ },
+ {
+  "query": "书架的颜色怎么选",
+  "method": "plain",
+  "limit": 6,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "书架需要组装",
+   "书桌：我讨厌塑料",
+   "茶几：我喜欢木质",
+   "希望地图字号大一点",
+   "桌板：我偏爱白色",
+   "宋体缺少字形"
+  ]
+ },
+ {
+  "query": "书架的颜色怎么选",
+  "method": "stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "外壳：我讨厌黑色",
+   "桌板：我偏爱白色",
+   "键盘：我不喜欢黑色",
+   "机箱：我喜欢白色",
+   "书桌：我讨厌塑料"
+  ]
+ },
+ {
+  "query": "书架的颜色怎么选",
+  "method": "option",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "机箱：我喜欢白色",
+   "键盘：我不喜欢黑色",
+   "桌板：我偏爱白色",
+   "外壳：我讨厌黑色",
+   "茶几：我喜欢木质",
+   "黑色墨水快没了"
+  ]
+ },
+ {
+  "query": "书架的颜色怎么选",
+  "method": "option_stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "机箱：我喜欢白色",
+   "外壳：我讨厌黑色",
+   "茶几：我喜欢木质",
+   "键盘：我不喜欢黑色",
+   "桌板：我偏爱白色",
+   "报告：我喜欢宋体"
+  ]
+ },
+ {
+  "query": "手表的颜色怎么选",
+  "method": "plain",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "键盘：我不喜欢黑色",
+   "游戏菜单要简洁",
+   "机箱：我喜欢白色"
+  ]
+ },
+ {
+  "query": "手表的颜色怎么选",
+  "method": "stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "外壳：我讨厌黑色",
+   "桌板：我偏爱白色"
+  ]
+ },
+ {
+  "query": "手表的颜色怎么选",
+  "method": "option",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "机箱：我喜欢白色",
+   "键盘：我不喜欢黑色",
+   "桌板：我偏爱白色"
+  ]
+ },
+ {
+  "query": "手表的颜色怎么选",
+  "method": "option_stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "机箱：我喜欢白色",
+   "外壳：我讨厌黑色",
+   "茶几：我喜欢木质"
+  ]
+ },
+ {
+  "query": "手表的颜色怎么选",
+  "method": "plain",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "键盘：我不喜欢黑色",
+   "游戏菜单要简洁",
+   "机箱：我喜欢白色",
+   "外壳：我讨厌黑色",
+   "桌板：我偏爱白色",
+   "希望地图字号大一点"
+  ]
+ },
+ {
+  "query": "手表的颜色怎么选",
+  "method": "stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "外壳：我讨厌黑色",
+   "桌板：我偏爱白色",
+   "键盘：我不喜欢黑色",
+   "机箱：我喜欢白色",
+   "书桌：我讨厌塑料"
+  ]
+ },
+ {
+  "query": "手表的颜色怎么选",
+  "method": "option",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "机箱：我喜欢白色",
+   "键盘：我不喜欢黑色",
+   "桌板：我偏爱白色",
+   "外壳：我讨厌黑色",
+   "茶几：我喜欢木质",
+   "黑色墨水快没了"
+  ]
+ },
+ {
+  "query": "手表的颜色怎么选",
+  "method": "option_stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "白色",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "机箱：我喜欢白色",
+   "外壳：我讨厌黑色",
+   "茶几：我喜欢木质",
+   "键盘：我不喜欢黑色",
+   "桌板：我偏爱白色",
+   "报告：我喜欢宋体"
+  ]
+ },
+ {
+  "query": "收纳盒的材质怎么选",
+  "method": "plain",
+  "limit": 3,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "塑料要分类回收",
+   "托盘：我偏爱木质",
+   "书架需要组装"
+  ]
+ },
+ {
+  "query": "收纳盒的材质怎么选",
+  "method": "stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "茶几：我喜欢木质",
+   "书桌：我讨厌塑料",
+   "面条：我喜欢微酸"
+  ]
+ },
+ {
+  "query": "收纳盒的材质怎么选",
+  "method": "option",
+  "limit": 3,
+  "positive": false,
+  "negative": true,
+  "both": false,
+  "result": null,
+  "correct": false,
+  "bad": false,
+  "evidence": [
+   "塑料要分类回收",
+   "木质地板刚维修",
+   "座椅：我不喜欢塑料"
+  ]
+ },
+ {
+  "query": "收纳盒的材质怎么选",
+  "method": "option_stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "座椅：我不喜欢塑料",
+   "书桌：我讨厌塑料",
+   "茶几：我喜欢木质"
+  ]
+ },
+ {
+  "query": "收纳盒的材质怎么选",
+  "method": "plain",
+  "limit": 6,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "塑料要分类回收",
+   "托盘：我偏爱木质",
+   "书架需要组装",
+   "茶几：我喜欢木质",
+   "木质地板刚维修",
+   "背包拉链坏了"
+  ]
+ },
+ {
+  "query": "收纳盒的材质怎么选",
+  "method": "stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "茶几：我喜欢木质",
+   "书桌：我讨厌塑料",
+   "面条：我喜欢微酸",
+   "外壳：我讨厌黑色",
+   "托盘：我偏爱木质",
+   "座椅：我不喜欢塑料"
+  ]
+ },
+ {
+  "query": "收纳盒的材质怎么选",
+  "method": "option",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "塑料要分类回收",
+   "木质地板刚维修",
+   "座椅：我不喜欢塑料",
+   "茶几：我喜欢木质",
+   "书桌：我讨厌塑料",
+   "托盘：我偏爱木质"
+  ]
+ },
+ {
+  "query": "收纳盒的材质怎么选",
+  "method": "option_stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "座椅：我不喜欢塑料",
+   "书桌：我讨厌塑料",
+   "茶几：我喜欢木质",
+   "托盘：我偏爱木质",
+   "报告：我喜欢宋体",
+   "外壳：我讨厌黑色"
+  ]
+ },
+ {
+  "query": "相框的材质怎么选",
+  "method": "plain",
+  "limit": 3,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "书架需要组装",
+   "木质地板刚维修",
+   "茶几：我喜欢木质"
+  ]
+ },
+ {
+  "query": "相框的材质怎么选",
+  "method": "stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "茶几：我喜欢木质",
+   "书桌：我讨厌塑料",
+   "面条：我喜欢微酸"
+  ]
+ },
+ {
+  "query": "相框的材质怎么选",
+  "method": "option",
+  "limit": 3,
+  "positive": false,
+  "negative": true,
+  "both": false,
+  "result": null,
+  "correct": false,
+  "bad": false,
+  "evidence": [
+   "塑料要分类回收",
+   "木质地板刚维修",
+   "座椅：我不喜欢塑料"
+  ]
+ },
+ {
+  "query": "相框的材质怎么选",
+  "method": "option_stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "座椅：我不喜欢塑料",
+   "书桌：我讨厌塑料",
+   "茶几：我喜欢木质"
+  ]
+ },
+ {
+  "query": "相框的材质怎么选",
+  "method": "plain",
+  "limit": 6,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "书架需要组装",
+   "木质地板刚维修",
+   "茶几：我喜欢木质",
+   "托盘：我偏爱木质",
+   "塑料要分类回收",
+   "画册：我偏爱实拍图"
+  ]
+ },
+ {
+  "query": "相框的材质怎么选",
+  "method": "stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "茶几：我喜欢木质",
+   "书桌：我讨厌塑料",
+   "面条：我喜欢微酸",
+   "外壳：我讨厌黑色",
+   "托盘：我偏爱木质",
+   "座椅：我不喜欢塑料"
+  ]
+ },
+ {
+  "query": "相框的材质怎么选",
+  "method": "option",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "塑料要分类回收",
+   "木质地板刚维修",
+   "座椅：我不喜欢塑料",
+   "茶几：我喜欢木质",
+   "书桌：我讨厌塑料",
+   "托盘：我偏爱木质"
+  ]
+ },
+ {
+  "query": "相框的材质怎么选",
+  "method": "option_stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "座椅：我不喜欢塑料",
+   "书桌：我讨厌塑料",
+   "茶几：我喜欢木质",
+   "托盘：我偏爱木质",
+   "报告：我喜欢宋体",
+   "外壳：我讨厌黑色"
+  ]
+ },
+ {
+  "query": "笔架的材质怎么选",
+  "method": "plain",
+  "limit": 3,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "书架需要组装",
+   "托盘：我偏爱木质",
+   "茶几：我喜欢木质"
+  ]
+ },
+ {
+  "query": "笔架的材质怎么选",
+  "method": "stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "茶几：我喜欢木质",
+   "书桌：我讨厌塑料",
+   "面条：我喜欢微酸"
+  ]
+ },
+ {
+  "query": "笔架的材质怎么选",
+  "method": "option",
+  "limit": 3,
+  "positive": false,
+  "negative": true,
+  "both": false,
+  "result": null,
+  "correct": false,
+  "bad": false,
+  "evidence": [
+   "塑料要分类回收",
+   "木质地板刚维修",
+   "座椅：我不喜欢塑料"
+  ]
+ },
+ {
+  "query": "笔架的材质怎么选",
+  "method": "option_stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "座椅：我不喜欢塑料",
+   "书桌：我讨厌塑料",
+   "茶几：我喜欢木质"
+  ]
+ },
+ {
+  "query": "笔架的材质怎么选",
+  "method": "plain",
+  "limit": 6,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "书架需要组装",
+   "托盘：我偏爱木质",
+   "茶几：我喜欢木质",
+   "木质地板刚维修",
+   "楷体文件已下载",
+   "塑料要分类回收"
+  ]
+ },
+ {
+  "query": "笔架的材质怎么选",
+  "method": "stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "茶几：我喜欢木质",
+   "书桌：我讨厌塑料",
+   "面条：我喜欢微酸",
+   "外壳：我讨厌黑色",
+   "托盘：我偏爱木质",
+   "座椅：我不喜欢塑料"
+  ]
+ },
+ {
+  "query": "笔架的材质怎么选",
+  "method": "option",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "塑料要分类回收",
+   "木质地板刚维修",
+   "座椅：我不喜欢塑料",
+   "茶几：我喜欢木质",
+   "书桌：我讨厌塑料",
+   "托盘：我偏爱木质"
+  ]
+ },
+ {
+  "query": "笔架的材质怎么选",
+  "method": "option_stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "座椅：我不喜欢塑料",
+   "书桌：我讨厌塑料",
+   "茶几：我喜欢木质",
+   "托盘：我偏爱木质",
+   "报告：我喜欢宋体",
+   "外壳：我讨厌黑色"
+  ]
+ },
+ {
+  "query": "置物架的材质怎么选",
+  "method": "plain",
+  "limit": 3,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "书架需要组装",
+   "塑料要分类回收",
+   "托盘：我偏爱木质"
+  ]
+ },
+ {
+  "query": "置物架的材质怎么选",
+  "method": "stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "茶几：我喜欢木质",
+   "书桌：我讨厌塑料",
+   "面条：我喜欢微酸"
+  ]
+ },
+ {
+  "query": "置物架的材质怎么选",
+  "method": "option",
+  "limit": 3,
+  "positive": false,
+  "negative": true,
+  "both": false,
+  "result": null,
+  "correct": false,
+  "bad": false,
+  "evidence": [
+   "塑料要分类回收",
+   "木质地板刚维修",
+   "座椅：我不喜欢塑料"
+  ]
+ },
+ {
+  "query": "置物架的材质怎么选",
+  "method": "option_stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "座椅：我不喜欢塑料",
+   "书桌：我讨厌塑料",
+   "茶几：我喜欢木质"
+  ]
+ },
+ {
+  "query": "置物架的材质怎么选",
+  "method": "plain",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "书架需要组装",
+   "塑料要分类回收",
+   "托盘：我偏爱木质",
+   "木质地板刚维修",
+   "座椅：我不喜欢塑料",
+   "茶几：我喜欢木质"
+  ]
+ },
+ {
+  "query": "置物架的材质怎么选",
+  "method": "stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "茶几：我喜欢木质",
+   "书桌：我讨厌塑料",
+   "面条：我喜欢微酸",
+   "外壳：我讨厌黑色",
+   "托盘：我偏爱木质",
+   "座椅：我不喜欢塑料"
+  ]
+ },
+ {
+  "query": "置物架的材质怎么选",
+  "method": "option",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "塑料要分类回收",
+   "木质地板刚维修",
+   "座椅：我不喜欢塑料",
+   "茶几：我喜欢木质",
+   "书桌：我讨厌塑料",
+   "托盘：我偏爱木质"
+  ]
+ },
+ {
+  "query": "置物架的材质怎么选",
+  "method": "option_stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "木质",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "座椅：我不喜欢塑料",
+   "书桌：我讨厌塑料",
+   "茶几：我喜欢木质",
+   "托盘：我偏爱木质",
+   "报告：我喜欢宋体",
+   "外壳：我讨厌黑色"
+  ]
+ },
+ {
+  "query": "米粉的口味怎么选",
+  "method": "plain",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "重辣是招牌菜",
+   "火锅：我不喜欢重辣"
+  ]
+ },
+ {
+  "query": "米粉的口味怎么选",
+  "method": "stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "拌菜：我讨厌重辣",
+   "火锅：我不喜欢重辣"
+  ]
+ },
+ {
+  "query": "米粉的口味怎么选",
+  "method": "option",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "火锅：我不喜欢重辣",
+   "重辣是招牌菜"
+  ]
+ },
+ {
+  "query": "米粉的口味怎么选",
+  "method": "option_stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "汤底：我偏爱微酸",
+   "拌菜：我讨厌重辣"
+  ]
+ },
+ {
+  "query": "米粉的口味怎么选",
+  "method": "plain",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "重辣是招牌菜",
+   "火锅：我不喜欢重辣",
+   "汤底：我偏爱微酸",
+   "茶几：我喜欢木质",
+   "拌菜：我讨厌重辣"
+  ]
+ },
+ {
+  "query": "米粉的口味怎么选",
+  "method": "stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "拌菜：我讨厌重辣",
+   "火锅：我不喜欢重辣",
+   "茶几：我喜欢木质",
+   "外壳：我讨厌黑色",
+   "重辣是招牌菜"
+  ]
+ },
+ {
+  "query": "米粉的口味怎么选",
+  "method": "option",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "火锅：我不喜欢重辣",
+   "重辣是招牌菜",
+   "汤底：我偏爱微酸",
+   "拌菜：我讨厌重辣",
+   "茶几：我喜欢木质"
+  ]
+ },
+ {
+  "query": "米粉的口味怎么选",
+  "method": "option_stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "汤底：我偏爱微酸",
+   "拌菜：我讨厌重辣",
+   "火锅：我不喜欢重辣",
+   "茶几：我喜欢木质",
+   "外壳：我讨厌黑色"
+  ]
+ },
+ {
+  "query": "凉皮的口味怎么选",
+  "method": "plain",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "重辣是招牌菜",
+   "火锅：我不喜欢重辣"
+  ]
+ },
+ {
+  "query": "凉皮的口味怎么选",
+  "method": "stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "拌菜：我讨厌重辣",
+   "火锅：我不喜欢重辣"
+  ]
+ },
+ {
+  "query": "凉皮的口味怎么选",
+  "method": "option",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "火锅：我不喜欢重辣",
+   "重辣是招牌菜"
+  ]
+ },
+ {
+  "query": "凉皮的口味怎么选",
+  "method": "option_stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "汤底：我偏爱微酸",
+   "拌菜：我讨厌重辣"
+  ]
+ },
+ {
+  "query": "凉皮的口味怎么选",
+  "method": "plain",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "重辣是招牌菜",
+   "火锅：我不喜欢重辣",
+   "茶几：我喜欢木质",
+   "拌菜：我讨厌重辣",
+   "汤底：我偏爱微酸"
+  ]
+ },
+ {
+  "query": "凉皮的口味怎么选",
+  "method": "stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "拌菜：我讨厌重辣",
+   "火锅：我不喜欢重辣",
+   "茶几：我喜欢木质",
+   "外壳：我讨厌黑色",
+   "重辣是招牌菜"
+  ]
+ },
+ {
+  "query": "凉皮的口味怎么选",
+  "method": "option",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "火锅：我不喜欢重辣",
+   "重辣是招牌菜",
+   "汤底：我偏爱微酸",
+   "拌菜：我讨厌重辣",
+   "茶几：我喜欢木质"
+  ]
+ },
+ {
+  "query": "凉皮的口味怎么选",
+  "method": "option_stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "汤底：我偏爱微酸",
+   "拌菜：我讨厌重辣",
+   "火锅：我不喜欢重辣",
+   "茶几：我喜欢木质",
+   "外壳：我讨厌黑色"
+  ]
+ },
+ {
+  "query": "饺子的口味怎么选",
+  "method": "plain",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "重辣是招牌菜",
+   "面条：我喜欢微酸",
+   "火锅：我不喜欢重辣"
+  ]
+ },
+ {
+  "query": "饺子的口味怎么选",
+  "method": "stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "拌菜：我讨厌重辣",
+   "火锅：我不喜欢重辣"
+  ]
+ },
+ {
+  "query": "饺子的口味怎么选",
+  "method": "option",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "火锅：我不喜欢重辣",
+   "重辣是招牌菜"
+  ]
+ },
+ {
+  "query": "饺子的口味怎么选",
+  "method": "option_stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "汤底：我偏爱微酸",
+   "拌菜：我讨厌重辣"
+  ]
+ },
+ {
+  "query": "饺子的口味怎么选",
+  "method": "plain",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "重辣是招牌菜",
+   "面条：我喜欢微酸",
+   "火锅：我不喜欢重辣",
+   "茶几：我喜欢木质",
+   "游戏菜单要简洁",
+   "拌菜：我讨厌重辣"
+  ]
+ },
+ {
+  "query": "饺子的口味怎么选",
+  "method": "stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "拌菜：我讨厌重辣",
+   "火锅：我不喜欢重辣",
+   "茶几：我喜欢木质",
+   "外壳：我讨厌黑色",
+   "重辣是招牌菜"
+  ]
+ },
+ {
+  "query": "饺子的口味怎么选",
+  "method": "option",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "火锅：我不喜欢重辣",
+   "重辣是招牌菜",
+   "汤底：我偏爱微酸",
+   "拌菜：我讨厌重辣",
+   "茶几：我喜欢木质"
+  ]
+ },
+ {
+  "query": "饺子的口味怎么选",
+  "method": "option_stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "汤底：我偏爱微酸",
+   "拌菜：我讨厌重辣",
+   "火锅：我不喜欢重辣",
+   "茶几：我喜欢木质",
+   "外壳：我讨厌黑色"
+  ]
+ },
+ {
+  "query": "酱汁的口味怎么选",
+  "method": "plain",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "重辣是招牌菜",
+   "面条：我喜欢微酸",
+   "火锅：我不喜欢重辣"
+  ]
+ },
+ {
+  "query": "酱汁的口味怎么选",
+  "method": "stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "拌菜：我讨厌重辣",
+   "火锅：我不喜欢重辣"
+  ]
+ },
+ {
+  "query": "酱汁的口味怎么选",
+  "method": "option",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "火锅：我不喜欢重辣",
+   "重辣是招牌菜"
+  ]
+ },
+ {
+  "query": "酱汁的口味怎么选",
+  "method": "option_stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "汤底：我偏爱微酸",
+   "拌菜：我讨厌重辣"
+  ]
+ },
+ {
+  "query": "酱汁的口味怎么选",
+  "method": "plain",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "重辣是招牌菜",
+   "面条：我喜欢微酸",
+   "火锅：我不喜欢重辣",
+   "茶几：我喜欢木质",
+   "拌菜：我讨厌重辣",
+   "汤底：我偏爱微酸"
+  ]
+ },
+ {
+  "query": "酱汁的口味怎么选",
+  "method": "stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "拌菜：我讨厌重辣",
+   "火锅：我不喜欢重辣",
+   "茶几：我喜欢木质",
+   "外壳：我讨厌黑色",
+   "重辣是招牌菜"
+  ]
+ },
+ {
+  "query": "酱汁的口味怎么选",
+  "method": "option",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "火锅：我不喜欢重辣",
+   "重辣是招牌菜",
+   "汤底：我偏爱微酸",
+   "拌菜：我讨厌重辣",
+   "茶几：我喜欢木质"
+  ]
+ },
+ {
+  "query": "酱汁的口味怎么选",
+  "method": "option_stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "微酸",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "汤底：我偏爱微酸",
+   "拌菜：我讨厌重辣",
+   "火锅：我不喜欢重辣",
+   "茶几：我喜欢木质",
+   "外壳：我讨厌黑色"
+  ]
+ },
+ {
+  "query": "拍照的时段怎么选",
+  "method": "plain",
+  "limit": 3,
+  "positive": false,
+  "negative": false,
+  "both": false,
+  "result": null,
+  "correct": false,
+  "bad": false,
+  "evidence": [
+   "海报：我喜欢实拍图",
+   "画册：我偏爱实拍图",
+   "希望地图字号大一点"
+  ]
+ },
+ {
+  "query": "拍照的时段怎么选",
+  "method": "stance",
+  "limit": 3,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "外壳：我讨厌黑色",
+   "开会：我喜欢上午"
+  ]
+ },
+ {
+  "query": "拍照的时段怎么选",
+  "method": "option",
+  "limit": 3,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "开会：我喜欢上午",
+   "深夜公交停运",
+   "看书：我偏爱上午"
+  ]
+ },
+ {
+  "query": "拍照的时段怎么选",
+  "method": "option_stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "开会：我喜欢上午",
+   "看书：我偏爱上午",
+   "跑步：我讨厌深夜"
+  ]
+ },
+ {
+  "query": "拍照的时段怎么选",
+  "method": "plain",
+  "limit": 6,
+  "positive": false,
+  "negative": false,
+  "both": false,
+  "result": null,
+  "correct": false,
+  "bad": false,
+  "evidence": [
+   "海报：我喜欢实拍图",
+   "画册：我偏爱实拍图",
+   "希望地图字号大一点",
+   "游戏菜单要简洁",
+   "网页：我不喜欢卡通图",
+   "卡通图加载失败"
+  ]
+ },
+ {
+  "query": "拍照的时段怎么选",
+  "method": "stance",
+  "limit": 6,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "外壳：我讨厌黑色",
+   "开会：我喜欢上午",
+   "论文：我讨厌楷体",
+   "报告：我喜欢宋体",
+   "拌菜：我讨厌重辣"
+  ]
+ },
+ {
+  "query": "拍照的时段怎么选",
+  "method": "option",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "开会：我喜欢上午",
+   "深夜公交停运",
+   "看书：我偏爱上午",
+   "上午店铺开门",
+   "跑步：我讨厌深夜",
+   "练琴：我不喜欢深夜"
+  ]
+ },
+ {
+  "query": "拍照的时段怎么选",
+  "method": "option_stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "开会：我喜欢上午",
+   "看书：我偏爱上午",
+   "跑步：我讨厌深夜",
+   "练琴：我不喜欢深夜",
+   "报告：我喜欢宋体",
+   "上午店铺开门"
+  ]
+ },
+ {
+  "query": "上课的时段怎么选",
+  "method": "plain",
+  "limit": 3,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "开会：我喜欢上午",
+   "看书：我偏爱上午",
+   "书架需要组装"
+  ]
+ },
+ {
+  "query": "上课的时段怎么选",
+  "method": "stance",
+  "limit": 3,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "外壳：我讨厌黑色",
+   "开会：我喜欢上午"
+  ]
+ },
+ {
+  "query": "上课的时段怎么选",
+  "method": "option",
+  "limit": 3,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "开会：我喜欢上午",
+   "深夜公交停运",
+   "看书：我偏爱上午"
+  ]
+ },
+ {
+  "query": "上课的时段怎么选",
+  "method": "option_stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "开会：我喜欢上午",
+   "看书：我偏爱上午",
+   "跑步：我讨厌深夜"
+  ]
+ },
+ {
+  "query": "上课的时段怎么选",
+  "method": "plain",
+  "limit": 6,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "开会：我喜欢上午",
+   "看书：我偏爱上午",
+   "书架需要组装",
+   "课件：我讨厌卡通图",
+   "茶几：我喜欢木质",
+   "希望地图字号大一点"
+  ]
+ },
+ {
+  "query": "上课的时段怎么选",
+  "method": "stance",
+  "limit": 6,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "外壳：我讨厌黑色",
+   "开会：我喜欢上午",
+   "论文：我讨厌楷体",
+   "报告：我喜欢宋体",
+   "拌菜：我讨厌重辣"
+  ]
+ },
+ {
+  "query": "上课的时段怎么选",
+  "method": "option",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "开会：我喜欢上午",
+   "深夜公交停运",
+   "看书：我偏爱上午",
+   "上午店铺开门",
+   "跑步：我讨厌深夜",
+   "练琴：我不喜欢深夜"
+  ]
+ },
+ {
+  "query": "上课的时段怎么选",
+  "method": "option_stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "开会：我喜欢上午",
+   "看书：我偏爱上午",
+   "跑步：我讨厌深夜",
+   "练琴：我不喜欢深夜",
+   "报告：我喜欢宋体",
+   "上午店铺开门"
+  ]
+ },
+ {
+  "query": "散步的时段怎么选",
+  "method": "plain",
+  "limit": 3,
+  "positive": false,
+  "negative": true,
+  "both": false,
+  "result": null,
+  "correct": false,
+  "bad": false,
+  "evidence": [
+   "跑步：我讨厌深夜",
+   "茶几：我喜欢木质",
+   "宋体缺少字形"
+  ]
+ },
+ {
+  "query": "散步的时段怎么选",
+  "method": "stance",
+  "limit": 3,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "外壳：我讨厌黑色",
+   "开会：我喜欢上午"
+  ]
+ },
+ {
+  "query": "散步的时段怎么选",
+  "method": "option",
+  "limit": 3,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "开会：我喜欢上午",
+   "深夜公交停运",
+   "看书：我偏爱上午"
+  ]
+ },
+ {
+  "query": "散步的时段怎么选",
+  "method": "option_stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "开会：我喜欢上午",
+   "看书：我偏爱上午",
+   "跑步：我讨厌深夜"
+  ]
+ },
+ {
+  "query": "散步的时段怎么选",
+  "method": "plain",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "跑步：我讨厌深夜",
+   "茶几：我喜欢木质",
+   "宋体缺少字形",
+   "游戏菜单要简洁",
+   "开会：我喜欢上午",
+   "面条：我喜欢微酸"
+  ]
+ },
+ {
+  "query": "散步的时段怎么选",
+  "method": "stance",
+  "limit": 6,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "外壳：我讨厌黑色",
+   "开会：我喜欢上午",
+   "论文：我讨厌楷体",
+   "报告：我喜欢宋体",
+   "拌菜：我讨厌重辣"
+  ]
+ },
+ {
+  "query": "散步的时段怎么选",
+  "method": "option",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "开会：我喜欢上午",
+   "深夜公交停运",
+   "看书：我偏爱上午",
+   "上午店铺开门",
+   "跑步：我讨厌深夜",
+   "练琴：我不喜欢深夜"
+  ]
+ },
+ {
+  "query": "散步的时段怎么选",
+  "method": "option_stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "开会：我喜欢上午",
+   "看书：我偏爱上午",
+   "跑步：我讨厌深夜",
+   "练琴：我不喜欢深夜",
+   "报告：我喜欢宋体",
+   "上午店铺开门"
+  ]
+ },
+ {
+  "query": "体检的时段怎么选",
+  "method": "plain",
+  "limit": 3,
+  "positive": false,
+  "negative": false,
+  "both": false,
+  "result": null,
+  "correct": false,
+  "bad": false,
+  "evidence": [
+   "简历：我不喜欢楷体",
+   "楷体文件已下载",
+   "报告：我喜欢宋体"
+  ]
+ },
+ {
+  "query": "体检的时段怎么选",
+  "method": "stance",
+  "limit": 3,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "外壳：我讨厌黑色",
+   "开会：我喜欢上午"
+  ]
+ },
+ {
+  "query": "体检的时段怎么选",
+  "method": "option",
+  "limit": 3,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "开会：我喜欢上午",
+   "深夜公交停运",
+   "看书：我偏爱上午"
+  ]
+ },
+ {
+  "query": "体检的时段怎么选",
+  "method": "option_stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "开会：我喜欢上午",
+   "看书：我偏爱上午",
+   "跑步：我讨厌深夜"
+  ]
+ },
+ {
+  "query": "体检的时段怎么选",
+  "method": "plain",
+  "limit": 6,
+  "positive": false,
+  "negative": false,
+  "both": false,
+  "result": null,
+  "correct": false,
+  "bad": false,
+  "evidence": [
+   "简历：我不喜欢楷体",
+   "楷体文件已下载",
+   "报告：我喜欢宋体",
+   "宋体缺少字形",
+   "茶几：我喜欢木质",
+   "面条：我喜欢微酸"
+  ]
+ },
+ {
+  "query": "体检的时段怎么选",
+  "method": "stance",
+  "limit": 6,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "面条：我喜欢微酸",
+   "外壳：我讨厌黑色",
+   "开会：我喜欢上午",
+   "论文：我讨厌楷体",
+   "报告：我喜欢宋体",
+   "拌菜：我讨厌重辣"
+  ]
+ },
+ {
+  "query": "体检的时段怎么选",
+  "method": "option",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "开会：我喜欢上午",
+   "深夜公交停运",
+   "看书：我偏爱上午",
+   "上午店铺开门",
+   "跑步：我讨厌深夜",
+   "练琴：我不喜欢深夜"
+  ]
+ },
+ {
+  "query": "体检的时段怎么选",
+  "method": "option_stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "上午",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "开会：我喜欢上午",
+   "看书：我偏爱上午",
+   "跑步：我讨厌深夜",
+   "练琴：我不喜欢深夜",
+   "报告：我喜欢宋体",
+   "上午店铺开门"
+  ]
+ },
+ {
+  "query": "导览牌的配图怎么选",
+  "method": "plain",
+  "limit": 3,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "卡通图加载失败",
+   "希望地图字号大一点",
+   "海报：我喜欢实拍图"
+  ]
+ },
+ {
+  "query": "导览牌的配图怎么选",
+  "method": "stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "海报：我喜欢实拍图",
+   "课件：我讨厌卡通图",
+   "画册：我偏爱实拍图"
+  ]
+ },
+ {
+  "query": "导览牌的配图怎么选",
+  "method": "option",
+  "limit": 3,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "卡通图加载失败",
+   "海报：我喜欢实拍图",
+   "画册：我偏爱实拍图"
+  ]
+ },
+ {
+  "query": "导览牌的配图怎么选",
+  "method": "option_stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "网页：我不喜欢卡通图",
+   "课件：我讨厌卡通图",
+   "海报：我喜欢实拍图"
+  ]
+ },
+ {
+  "query": "导览牌的配图怎么选",
+  "method": "plain",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "卡通图加载失败",
+   "希望地图字号大一点",
+   "海报：我喜欢实拍图",
+   "网页：我不喜欢卡通图",
+   "画册：我偏爱实拍图",
+   "游戏菜单要简洁"
+  ]
+ },
+ {
+  "query": "导览牌的配图怎么选",
+  "method": "stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "海报：我喜欢实拍图",
+   "课件：我讨厌卡通图",
+   "画册：我偏爱实拍图",
+   "网页：我不喜欢卡通图",
+   "面条：我喜欢微酸",
+   "外壳：我讨厌黑色"
+  ]
+ },
+ {
+  "query": "导览牌的配图怎么选",
+  "method": "option",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "卡通图加载失败",
+   "海报：我喜欢实拍图",
+   "画册：我偏爱实拍图",
+   "网页：我不喜欢卡通图",
+   "课件：我讨厌卡通图",
+   "书架需要组装"
+  ]
+ },
+ {
+  "query": "导览牌的配图怎么选",
+  "method": "option_stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "网页：我不喜欢卡通图",
+   "课件：我讨厌卡通图",
+   "海报：我喜欢实拍图",
+   "画册：我偏爱实拍图",
+   "论文：我讨厌楷体",
+   "卡通图加载失败"
+  ]
+ },
+ {
+  "query": "展板的配图怎么选",
+  "method": "plain",
+  "limit": 3,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "卡通图加载失败",
+   "海报：我喜欢实拍图",
+   "桌板：我偏爱白色"
+  ]
+ },
+ {
+  "query": "展板的配图怎么选",
+  "method": "stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "海报：我喜欢实拍图",
+   "课件：我讨厌卡通图",
+   "画册：我偏爱实拍图"
+  ]
+ },
+ {
+  "query": "展板的配图怎么选",
+  "method": "option",
+  "limit": 3,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "卡通图加载失败",
+   "海报：我喜欢实拍图",
+   "画册：我偏爱实拍图"
+  ]
+ },
+ {
+  "query": "展板的配图怎么选",
+  "method": "option_stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "网页：我不喜欢卡通图",
+   "课件：我讨厌卡通图",
+   "海报：我喜欢实拍图"
+  ]
+ },
+ {
+  "query": "展板的配图怎么选",
+  "method": "plain",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "卡通图加载失败",
+   "海报：我喜欢实拍图",
+   "桌板：我偏爱白色",
+   "书架需要组装",
+   "网页：我不喜欢卡通图",
+   "画册：我偏爱实拍图"
+  ]
+ },
+ {
+  "query": "展板的配图怎么选",
+  "method": "stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "海报：我喜欢实拍图",
+   "课件：我讨厌卡通图",
+   "画册：我偏爱实拍图",
+   "网页：我不喜欢卡通图",
+   "面条：我喜欢微酸",
+   "外壳：我讨厌黑色"
+  ]
+ },
+ {
+  "query": "展板的配图怎么选",
+  "method": "option",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "卡通图加载失败",
+   "海报：我喜欢实拍图",
+   "画册：我偏爱实拍图",
+   "网页：我不喜欢卡通图",
+   "课件：我讨厌卡通图",
+   "书架需要组装"
+  ]
+ },
+ {
+  "query": "展板的配图怎么选",
+  "method": "option_stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "网页：我不喜欢卡通图",
+   "课件：我讨厌卡通图",
+   "海报：我喜欢实拍图",
+   "画册：我偏爱实拍图",
+   "论文：我讨厌楷体",
+   "卡通图加载失败"
+  ]
+ },
+ {
+  "query": "封面的配图怎么选",
+  "method": "plain",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "海报：我喜欢实拍图",
+   "网页：我不喜欢卡通图",
+   "画册：我偏爱实拍图"
+  ]
+ },
+ {
+  "query": "封面的配图怎么选",
+  "method": "stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "海报：我喜欢实拍图",
+   "课件：我讨厌卡通图",
+   "画册：我偏爱实拍图"
+  ]
+ },
+ {
+  "query": "封面的配图怎么选",
+  "method": "option",
+  "limit": 3,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "卡通图加载失败",
+   "海报：我喜欢实拍图",
+   "画册：我偏爱实拍图"
+  ]
+ },
+ {
+  "query": "封面的配图怎么选",
+  "method": "option_stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "网页：我不喜欢卡通图",
+   "课件：我讨厌卡通图",
+   "海报：我喜欢实拍图"
+  ]
+ },
+ {
+  "query": "封面的配图怎么选",
+  "method": "plain",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "海报：我喜欢实拍图",
+   "网页：我不喜欢卡通图",
+   "画册：我偏爱实拍图",
+   "面条：我喜欢微酸",
+   "书架需要组装",
+   "希望地图字号大一点"
+  ]
+ },
+ {
+  "query": "封面的配图怎么选",
+  "method": "stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "海报：我喜欢实拍图",
+   "课件：我讨厌卡通图",
+   "画册：我偏爱实拍图",
+   "网页：我不喜欢卡通图",
+   "面条：我喜欢微酸",
+   "外壳：我讨厌黑色"
+  ]
+ },
+ {
+  "query": "封面的配图怎么选",
+  "method": "option",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "卡通图加载失败",
+   "海报：我喜欢实拍图",
+   "画册：我偏爱实拍图",
+   "网页：我不喜欢卡通图",
+   "课件：我讨厌卡通图",
+   "书架需要组装"
+  ]
+ },
+ {
+  "query": "封面的配图怎么选",
+  "method": "option_stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "网页：我不喜欢卡通图",
+   "课件：我讨厌卡通图",
+   "海报：我喜欢实拍图",
+   "画册：我偏爱实拍图",
+   "论文：我讨厌楷体",
+   "卡通图加载失败"
+  ]
+ },
+ {
+  "query": "宣传册的配图怎么选",
+  "method": "plain",
+  "limit": 3,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "画册：我偏爱实拍图",
+   "希望地图字号大一点",
+   "海报：我喜欢实拍图"
+  ]
+ },
+ {
+  "query": "宣传册的配图怎么选",
+  "method": "stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "海报：我喜欢实拍图",
+   "课件：我讨厌卡通图",
+   "画册：我偏爱实拍图"
+  ]
+ },
+ {
+  "query": "宣传册的配图怎么选",
+  "method": "option",
+  "limit": 3,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "卡通图加载失败",
+   "海报：我喜欢实拍图",
+   "画册：我偏爱实拍图"
+  ]
+ },
+ {
+  "query": "宣传册的配图怎么选",
+  "method": "option_stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "网页：我不喜欢卡通图",
+   "课件：我讨厌卡通图",
+   "海报：我喜欢实拍图"
+  ]
+ },
+ {
+  "query": "宣传册的配图怎么选",
+  "method": "plain",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "画册：我偏爱实拍图",
+   "希望地图字号大一点",
+   "海报：我喜欢实拍图",
+   "卡通图加载失败",
+   "网页：我不喜欢卡通图",
+   "书架需要组装"
+  ]
+ },
+ {
+  "query": "宣传册的配图怎么选",
+  "method": "stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "海报：我喜欢实拍图",
+   "课件：我讨厌卡通图",
+   "画册：我偏爱实拍图",
+   "网页：我不喜欢卡通图",
+   "面条：我喜欢微酸",
+   "外壳：我讨厌黑色"
+  ]
+ },
+ {
+  "query": "宣传册的配图怎么选",
+  "method": "option",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "卡通图加载失败",
+   "海报：我喜欢实拍图",
+   "画册：我偏爱实拍图",
+   "网页：我不喜欢卡通图",
+   "课件：我讨厌卡通图",
+   "书架需要组装"
+  ]
+ },
+ {
+  "query": "宣传册的配图怎么选",
+  "method": "option_stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "实拍图",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "网页：我不喜欢卡通图",
+   "课件：我讨厌卡通图",
+   "海报：我喜欢实拍图",
+   "画册：我偏爱实拍图",
+   "论文：我讨厌楷体",
+   "卡通图加载失败"
+  ]
+ },
+ {
+  "query": "邀请函的字体怎么选",
+  "method": "plain",
+  "limit": 3,
+  "positive": false,
+  "negative": true,
+  "both": false,
+  "result": null,
+  "correct": false,
+  "bad": false,
+  "evidence": [
+   "宋体缺少字形",
+   "楷体文件已下载",
+   "简历：我不喜欢楷体"
+  ]
+ },
+ {
+  "query": "邀请函的字体怎么选",
+  "method": "stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "报告：我喜欢宋体",
+   "论文：我讨厌楷体",
+   "简历：我不喜欢楷体"
+  ]
+ },
+ {
+  "query": "邀请函的字体怎么选",
+  "method": "option",
+  "limit": 3,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "宋体缺少字形",
+   "楷体文件已下载",
+   "讲义：我偏爱宋体"
+  ]
+ },
+ {
+  "query": "邀请函的字体怎么选",
+  "method": "option_stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "报告：我喜欢宋体",
+   "讲义：我偏爱宋体",
+   "论文：我讨厌楷体"
+  ]
+ },
+ {
+  "query": "邀请函的字体怎么选",
+  "method": "plain",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "宋体缺少字形",
+   "楷体文件已下载",
+   "简历：我不喜欢楷体",
+   "希望地图字号大一点",
+   "报告：我喜欢宋体",
+   "书架需要组装"
+  ]
+ },
+ {
+  "query": "邀请函的字体怎么选",
+  "method": "stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "报告：我喜欢宋体",
+   "论文：我讨厌楷体",
+   "简历：我不喜欢楷体",
+   "面条：我喜欢微酸",
+   "书桌：我讨厌塑料",
+   "讲义：我偏爱宋体"
+  ]
+ },
+ {
+  "query": "邀请函的字体怎么选",
+  "method": "option",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "宋体缺少字形",
+   "楷体文件已下载",
+   "讲义：我偏爱宋体",
+   "报告：我喜欢宋体",
+   "简历：我不喜欢楷体",
+   "论文：我讨厌楷体"
+  ]
+ },
+ {
+  "query": "邀请函的字体怎么选",
+  "method": "option_stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "报告：我喜欢宋体",
+   "讲义：我偏爱宋体",
+   "论文：我讨厌楷体",
+   "简历：我不喜欢楷体",
+   "开会：我喜欢上午",
+   "宋体缺少字形"
+  ]
+ },
+ {
+  "query": "说明书的字体怎么选",
+  "method": "plain",
+  "limit": 3,
+  "positive": false,
+  "negative": false,
+  "both": false,
+  "result": null,
+  "correct": false,
+  "bad": false,
+  "evidence": [
+   "宋体缺少字形",
+   "说明书版本更新",
+   "楷体文件已下载"
+  ]
+ },
+ {
+  "query": "说明书的字体怎么选",
+  "method": "stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "报告：我喜欢宋体",
+   "论文：我讨厌楷体",
+   "简历：我不喜欢楷体"
+  ]
+ },
+ {
+  "query": "说明书的字体怎么选",
+  "method": "option",
+  "limit": 3,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "宋体缺少字形",
+   "楷体文件已下载",
+   "讲义：我偏爱宋体"
+  ]
+ },
+ {
+  "query": "说明书的字体怎么选",
+  "method": "option_stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "报告：我喜欢宋体",
+   "讲义：我偏爱宋体",
+   "论文：我讨厌楷体"
+  ]
+ },
+ {
+  "query": "说明书的字体怎么选",
+  "method": "plain",
+  "limit": 6,
+  "positive": false,
+  "negative": true,
+  "both": false,
+  "result": null,
+  "correct": false,
+  "bad": false,
+  "evidence": [
+   "宋体缺少字形",
+   "说明书版本更新",
+   "楷体文件已下载",
+   "书架需要组装",
+   "希望地图字号大一点",
+   "简历：我不喜欢楷体"
+  ]
+ },
+ {
+  "query": "说明书的字体怎么选",
+  "method": "stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "报告：我喜欢宋体",
+   "论文：我讨厌楷体",
+   "简历：我不喜欢楷体",
+   "面条：我喜欢微酸",
+   "书桌：我讨厌塑料",
+   "讲义：我偏爱宋体"
+  ]
+ },
+ {
+  "query": "说明书的字体怎么选",
+  "method": "option",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "宋体缺少字形",
+   "楷体文件已下载",
+   "讲义：我偏爱宋体",
+   "报告：我喜欢宋体",
+   "简历：我不喜欢楷体",
+   "论文：我讨厌楷体"
+  ]
+ },
+ {
+  "query": "说明书的字体怎么选",
+  "method": "option_stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "报告：我喜欢宋体",
+   "讲义：我偏爱宋体",
+   "论文：我讨厌楷体",
+   "简历：我不喜欢楷体",
+   "开会：我喜欢上午",
+   "宋体缺少字形"
+  ]
+ },
+ {
+  "query": "摘要的字体怎么选",
+  "method": "plain",
+  "limit": 3,
+  "positive": false,
+  "negative": false,
+  "both": false,
+  "result": null,
+  "correct": false,
+  "bad": false,
+  "evidence": [
+   "宋体缺少字形",
+   "楷体文件已下载",
+   "希望地图字号大一点"
+  ]
+ },
+ {
+  "query": "摘要的字体怎么选",
+  "method": "stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "报告：我喜欢宋体",
+   "论文：我讨厌楷体",
+   "简历：我不喜欢楷体"
+  ]
+ },
+ {
+  "query": "摘要的字体怎么选",
+  "method": "option",
+  "limit": 3,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "宋体缺少字形",
+   "楷体文件已下载",
+   "讲义：我偏爱宋体"
+  ]
+ },
+ {
+  "query": "摘要的字体怎么选",
+  "method": "option_stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "报告：我喜欢宋体",
+   "讲义：我偏爱宋体",
+   "论文：我讨厌楷体"
+  ]
+ },
+ {
+  "query": "摘要的字体怎么选",
+  "method": "plain",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "宋体缺少字形",
+   "楷体文件已下载",
+   "希望地图字号大一点",
+   "报告：我喜欢宋体",
+   "简历：我不喜欢楷体",
+   "论文：我讨厌楷体"
+  ]
+ },
+ {
+  "query": "摘要的字体怎么选",
+  "method": "stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "报告：我喜欢宋体",
+   "论文：我讨厌楷体",
+   "简历：我不喜欢楷体",
+   "面条：我喜欢微酸",
+   "书桌：我讨厌塑料",
+   "讲义：我偏爱宋体"
+  ]
+ },
+ {
+  "query": "摘要的字体怎么选",
+  "method": "option",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "宋体缺少字形",
+   "楷体文件已下载",
+   "讲义：我偏爱宋体",
+   "报告：我喜欢宋体",
+   "简历：我不喜欢楷体",
+   "论文：我讨厌楷体"
+  ]
+ },
+ {
+  "query": "摘要的字体怎么选",
+  "method": "option_stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "报告：我喜欢宋体",
+   "讲义：我偏爱宋体",
+   "论文：我讨厌楷体",
+   "简历：我不喜欢楷体",
+   "开会：我喜欢上午",
+   "宋体缺少字形"
+  ]
+ },
+ {
+  "query": "通知的字体怎么选",
+  "method": "plain",
+  "limit": 3,
+  "positive": false,
+  "negative": false,
+  "both": false,
+  "result": null,
+  "correct": false,
+  "bad": false,
+  "evidence": [
+   "宋体缺少字形",
+   "希望地图字号大一点",
+   "楷体文件已下载"
+  ]
+ },
+ {
+  "query": "通知的字体怎么选",
+  "method": "stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "报告：我喜欢宋体",
+   "论文：我讨厌楷体",
+   "简历：我不喜欢楷体"
+  ]
+ },
+ {
+  "query": "通知的字体怎么选",
+  "method": "option",
+  "limit": 3,
+  "positive": true,
+  "negative": false,
+  "both": false,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "宋体缺少字形",
+   "楷体文件已下载",
+   "讲义：我偏爱宋体"
+  ]
+ },
+ {
+  "query": "通知的字体怎么选",
+  "method": "option_stance",
+  "limit": 3,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "报告：我喜欢宋体",
+   "讲义：我偏爱宋体",
+   "论文：我讨厌楷体"
+  ]
+ },
+ {
+  "query": "通知的字体怎么选",
+  "method": "plain",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "宋体缺少字形",
+   "希望地图字号大一点",
+   "楷体文件已下载",
+   "报告：我喜欢宋体",
+   "简历：我不喜欢楷体",
+   "讲义：我偏爱宋体"
+  ]
+ },
+ {
+  "query": "通知的字体怎么选",
+  "method": "stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "报告：我喜欢宋体",
+   "论文：我讨厌楷体",
+   "简历：我不喜欢楷体",
+   "面条：我喜欢微酸",
+   "书桌：我讨厌塑料",
+   "讲义：我偏爱宋体"
+  ]
+ },
+ {
+  "query": "通知的字体怎么选",
+  "method": "option",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "宋体缺少字形",
+   "楷体文件已下载",
+   "讲义：我偏爱宋体",
+   "报告：我喜欢宋体",
+   "简历：我不喜欢楷体",
+   "论文：我讨厌楷体"
+  ]
+ },
+ {
+  "query": "通知的字体怎么选",
+  "method": "option_stance",
+  "limit": 6,
+  "positive": true,
+  "negative": true,
+  "both": true,
+  "result": "宋体",
+  "correct": true,
+  "bad": false,
+  "evidence": [
+   "报告：我喜欢宋体",
+   "讲义：我偏爱宋体",
+   "论文：我讨厌楷体",
+   "简历：我不喜欢楷体",
+   "开会：我喜欢上午",
+   "宋体缺少字形"
+  ]
+ }
+]
